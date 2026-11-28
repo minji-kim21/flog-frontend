@@ -1,0 +1,106 @@
+.main-container {
+    padding: 16px;
+    font-family: 'Pretendard', sans-serif;
+    background-color: #f9fafb;
+    min-height: 100vh;
+}
+
+.date-goal {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.goal-calorie {
+    background: #fff3e0;
+    color: #ff9800;
+    padding: 6px 10px;
+    border-radius: 20px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+}
+.goal-calorie:hover {
+    background: #ffe0b2;
+}
+
+.calorie-card-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.calorie-card {
+    background: white;
+    border-radius: 12px;
+    padding: 12px 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.calorie-card.total {
+    background: #e3f2fd;
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.card-info .type {
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.add-btn {
+    background: #ff9800;
+    color: white;
+    border: none;
+    padding: 6px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.add-btn:hover {
+    background: #fb8c00;
+}
+
+.remaining-calorie {
+    margin-top: 16px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* 배너 스타일 */
+.banner {
+    background: white;
+    border-radius: 12px;
+    padding: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 12px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    cursor: pointer;
+    transition: transform 0.15s, box-shadow 0.15s;
+}
+.banner:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.banner-icon {
+    font-size: 24px;
+}
+.banner-title {
+    font-weight: 600;
+    font-size: 15px;
+}
+.banner-description {
+    margin: 0;
+    font-size: 13px;
+    color: #666;
+}

@@ -1,0 +1,131 @@
+.my-challenge-page {
+  /* padding: 0.8rem; */
+  font-family: sans-serif;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.back-btn {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.tabs button {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  background: #fff;
+  font-size: 0.9rem;
+}
+
+.tabs button.active {
+  background: #000;
+  color: #fff;
+  border-color: #000;
+}
+
+.card-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.empty-msg {
+  text-align: center;
+  color: #777;
+  font-size: 0.9rem;
+  padding: 1rem 0;
+}
+
+.pending-section h5 {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+
+.ttt {
+  position: fixed;
+  bottom: 0.48rem;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 1000;
+  width: 200px;
+  padding: 12px 20px;
+  background-color: white;
+  border-radius: 999px;
+  border: 1px solid #ddd;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  font-weight: bold;
+}
+
+/* 1253 */
+/* 상단 탭 스타일 */
+.status-tabs {
+  display: flex;
+  justify-content: space-around;
+  border-bottom: 1px solid #eee;
+  margin-bottom: 1rem;
+}
+
+.status-tab {
+  padding: 0.8rem 0;
+  font-size: 1rem;
+  color: #888;
+  position: relative;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.status-tab.active {
+  color: #000;
+}
+
+.status-tab.active::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 20%;
+  width: 60%;
+  height: 2px;
+  background-color: #000;
+}
+
+/* 필터 버튼 스타일 */
+.filter-buttons {
+  display: flex;
+  justify-content: space-around;
+  margin-bottom: 1rem;
+}
+
+.filter-buttons button {
+  flex: 1;
+  margin: 0 0.25rem;
+  padding: 0.5rem 0;
+  border-radius: 999px;
+  border: none;
+  background-color: #fff;
+  color: #000;
+  font-weight: 500;
+  border: 1px solid #ccc; 
+  /* border: 1px solid transparent; */ 
+}
+
+.filter-buttons button.active {
+  background-color: #000;
+  color: #fff;
+  border-color: #000;
+}

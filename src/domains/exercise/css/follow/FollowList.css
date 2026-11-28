@@ -1,0 +1,222 @@
+/* FollowList.css - Instagram Style */
+
+.ex-follow-container {
+    margin: 0 auto;
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.ex-follow-list {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.ex-follow-user-clickable{
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 8px;
+    padding: 0.2rem;
+}
+
+.ex-follow-item {
+    display: flex;
+    align-items: center;
+    /* border-bottom: 1px solid #f0f0f0; */
+    transition: background-color 0.2s ease;
+    cursor: pointer;
+    margin-bottom: 0.5rem;
+    padding-right: 0.5rem;
+    border-radius: 5px;
+}
+
+.ex-follow-item:last-child {
+    border-bottom: none;
+}
+
+.ex-follow-item:hover {
+    background-color: #fafafa;
+}
+
+.ex-follow-profile-container {
+    position: relative;
+    margin-right: 16px;
+}
+
+.ex-follow-profile-image {
+    width: 3.5rem;
+    height: 3.5rem;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #e1e5e9;
+    transition: border-color 0.2s ease;
+}
+/* 
+.ex-follow-profile-image:hover {
+    border-color: #405de6;
+} */
+
+.ex-follow-profile-icon {
+    margin-left: -0.37rem;
+    font-size: 3.4rem;
+    color: #c7c7cc;
+    transition: color 0.2s ease;
+}
+/* 
+/* .ex-follow-profile-icon:hover {
+    color: #405de6;
+} */
+
+.ex-follow-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.ex-follow-nickname {
+    font-size: 16px;
+    font-weight: 600;
+    color: #262626;
+    margin: 0;
+    line-height: 1.4;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ex-follow-status {
+    font-size: 14px;
+    color: #8e8e8e;
+    margin-top: 2px;
+    line-height: 1.3;
+}
+
+.ex-follow-actions {
+    margin-left: auto;
+}
+
+.ex-follow-btn {
+    background: #0095f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 80px;
+}
+
+.ex-follow-btn:hover {
+    background: #1877f2;
+    transform: translateY(-1px);
+}
+
+.ex-follow-btn-secondary {
+    background: #f0f0f0;
+    color: #262626;
+    border: 1px solid #dbdbdb;
+}
+
+.ex-follow-btn-secondary:hover {
+    background: #e0e0e0;
+    border-color: #b0b0b0;
+}
+
+.ex-follow-empty {
+    text-align: center;
+    padding: 5rem 2rem;
+    color: #8e8e8e;
+}
+
+.ex-follow-empty-icon {
+    margin: 0 auto;
+    font-size: 2.5rem;
+    color: #c7c7cc;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.ex-follow-empty-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #262626;
+    margin-bottom: 0.5rem;
+}
+
+.ex-follow-empty-text {
+    font-size: 0.9rem;
+    color: #8e8e8e;
+    line-height: 1.4;
+}
+
+/* 모바일 반응형 */
+/* @media (max-width: 768px) {
+    .ex-follow-container {
+        border-radius: 0;
+        box-shadow: none;
+        border-top: 1px solid #dbdbdb;
+        border-bottom: 1px solid #dbdbdb;
+    }
+    
+    .ex-follow-item {
+        padding: 12px 16px;
+    }
+    
+    .ex-follow-profile-image,
+    .ex-follow-profile-icon {
+
+        width: 3rem;
+        height: 3rem;
+        font-size: 3rem;
+    }
+    
+    .ex-follow-nickname {
+        font-size: 15px;
+    }
+    
+    .ex-follow-btn {
+        padding: 6px 12px;
+        font-size: 13px;
+        min-width: 70px;
+    }
+} */
+
+/* 다크모드 지원 */
+/* @media (prefers-color-scheme: dark) {
+    .ex-follow-container {
+        background: #000000;
+        border: 1px solid #262626;
+    }
+    
+    .ex-follow-item {
+        border-bottom-color: #262626;
+    }
+    
+    .ex-follow-item:hover {
+        background-color: #121212;
+    }
+    
+    .ex-follow-nickname {
+        color: #ffffff;
+    }
+    
+    .ex-follow-empty-title {
+        color: #ffffff;
+    }
+    
+    .ex-follow-profile-image {
+        border-color: #262626;
+    }
+    
+    .ex-follow-btn-secondary {
+        background: #262626;
+        color: #ffffff;
+        border-color: #363636;
+    }
+    
+    .ex-follow-btn-secondary:hover {
+        background: #363636;
+    }
+} */

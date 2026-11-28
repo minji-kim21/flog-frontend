@@ -1,0 +1,142 @@
+/* FatCharts.css */
+
+/* 전체 차트 영역 */
+.ex-fatCharts-wrapper {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    background-color: #ffffff;
+    /*border: 1px solid #e2e8f0;*/
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+}
+
+/* 제목 스타일 */
+.ex-fatCharts-weight-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    color: #4a5568;
+    padding: 12px 20px;
+    /*background: #f8fafc;*/
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.ex-fatCharts-weight-title i {
+    font-size: 14px;
+}
+
+/* 드롭다운 메뉴 */
+.ex-fatCharts-menu {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+    z-index: 1000;
+    min-width: 180px;
+}
+
+.ex-fatCharts-menu li {
+    padding: 12px 20px;
+    cursor: pointer;
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.ex-fatCharts-menu li:hover {
+    background-color: #f1f5f9;
+    color: #2d3748;
+}
+
+/* 차트 컨테이너 */
+.ex-fatCharts-wrapper .recharts-wrapper {
+    margin-top: 10px;
+}
+
+/* X, Y축 눈금 텍스트 */
+.ex-fatCharts-tick {
+    font-size: 12px;
+    fill: #718096;
+    font-weight: 500;
+}
+
+/* 툴팁 스타일 */
+.ex-fatCharts-tooltip {
+    background: white !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    padding: 12px !important;
+}
+
+.ex-fatCharts-tooltip-label {
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.ex-fatCharts-tooltip-item {
+    color: #4a5568 !important;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+/* 라인 스타일 */
+.ex-fatCharts-line {
+    stroke-width: 2;
+}
+
+/* 포커스 제거 */
+.ex-fatCharts-wrapper:focus,
+.ex-fatCharts-wrapper *:focus {
+    outline: none;
+}
+
+/* 데이터가 없을 때 문구 */
+.ex-fatCharts-no-data{
+    text-align: center;
+    color: #a0aec0;
+    font-size: 14px;
+    margin: 3rem 0;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .ex-fatCharts-wrapper {
+        padding: 15px;
+        margin: 0 10px;
+    }
+
+    .ex-fatCharts-weight-title {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .ex-fatCharts-menu {
+        min-width: 160px;
+    }
+}
+
+@media (max-width: 576px) {
+    .ex-fatCharts-wrapper {
+        padding: 12px;
+    }
+
+    .ex-fatCharts-weight-title {
+        font-size: 15px;
+    }
+}

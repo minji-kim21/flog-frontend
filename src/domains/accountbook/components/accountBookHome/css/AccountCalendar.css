@@ -1,0 +1,182 @@
+.account-calendar .react-calendar__tile:not(.react-calendar__tile--neighboringMonth).sunday .tile-day {
+  color: red;
+}
+
+.account-calendar .react-calendar__tile:not(.react-calendar__tile--neighboringMonth).saturday .tile-day {
+  color: #2196f3;
+}
+
+.account-calendar .react-calendar__tile:not(.react-calendar__tile--neighboringMonth).holiday .tile-day {
+  color: red;
+}
+
+/* 전체 달력 박스 */
+.account-calendar .account-calendar {
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* react-calendar 전체 */
+.account-calendar .react-calendar {
+  width: 100%;
+  border: none;
+}
+
+
+/* 요일(일~토) 타이틀 인데 달력 상단 줄 조정용*/
+.account-calendar .react-calendar__month-view__weekdays {
+  padding: 0.1rem 0;
+  border-bottom: 1px solid #e0e0e000;
+}
+
+/* 각 날짜 셀 */
+.account-calendar .react-calendar__tile {
+  padding: 10px 6px;;
+  background: none;
+  border: none;
+  text-align: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  height: 55px;
+  vertical-align: top;
+  position: relative;
+}
+
+/* react-calendar 기본 주말 빨간색 제거 */
+.account-calendar .react-calendar__month-view__days__day--weekend {
+  color: inherit !important;
+}
+
+/* ✅ 요일별 클래스 적용은 가장 마지막에! */
+.account-calendar .react-calendar__month-view__days__day--0 {
+  color: red !important;
+
+}
+
+.account-calendar .react-calendar__month-view__days__day--6 {
+  color: #2196f3 !important;
+
+}
+/* 기본 hover 효과 (비선택된 날짜만 적용) */
+.account-calendar .react-calendar__tile:hover:not(.react-calendar__tile--active) {
+  background-color: #f0f8ff00; /* 투명도를 높혀서 호버 오작동 수정*/
+}
+
+/* 오늘 날짜 */
+.account-calendar .react-calendar__tile--now {
+  background-color: transparent;
+  border: none;
+}
+
+
+.account-calendar .tile-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  height: 100%;
+  padding-top: 2px; /* 줄임 */
+}
+
+.account-calendar .tile-day {
+  color: #000; /* 일반 날짜의 기본 글자색을 명시적으로 지정 */
+  font-size: 0.9rem;
+  width: 28px;
+  height: 24px; /* 살짝 줄임 */
+  display: flex;
+  justify-content: center;
+  align-items: center; /* 변경: 중앙 정렬로 숫자 상하 균형 */
+  margin-bottom: 1px; /* 줄임 */
+  flex-shrink: 0;
+}
+
+/* 오늘 날짜의 숫자 색상 지정 (더 높은 우선순위) */
+.account-calendar .react-calendar__tile--now .tile-day {
+  color: #00A651;
+  font-weight: bold;
+}
+
+.account-calendar .react-calendar__navigation {
+  display: none;
+}
+
+.account-calendar .react-calendar__month-view__weekdays,
+.account-calendar .react-calendar__month-view__weekdays__weekday {
+  display: none;
+}
+
+
+/* 달력 셀 내 입금/지출 금액 표시 스타일 */
+.account-calendar .tile-amounts {
+  font-size: 0.7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  min-height: 20px; /* 아래 공간 확보 */
+}
+
+.account-calendar .tile-income {
+  color: rgba(3, 106, 196, 1);
+  font-size: 8px;
+  line-height: 10px;
+  font-weight: normal;
+}
+
+.account-calendar .tile-expense {
+  color: rgba(197, 24, 24, 1);
+  font-size: 8px;
+  line-height: 10px;
+  font-weight: normal;
+}
+
+.account-calendar .tile-day.holiday:not(.react-calendar__tile--neighboringMonth .tile-day) {
+  color: red
+}
+
+.account-calendar .react-calendar__tile--active .tile-day {
+  background: transparent !important; /* 선택된 날짜의 숫자 배경을 투명하게 변경합니다. */
+  color: #00A651 !important;
+  border-radius: 50%;
+  justify-content: center;
+  align-items: center; /* 추가 */
+}
+
+/* 선택된 날짜의 전체 타일 스타일 */
+.account-calendar .react-calendar__tile--active {
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  
+}
+
+.account-calendar .react-calendar__year-view,
+.account-calendar .react-calendar__decade-view,
+.account-calendar .react-calendar__century-view {
+  position: absolute;
+  background-color: white;
+  bottom: auto;
+  top : 100%;
+  left: 0;
+  right: 0;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border: 1px solid #ddd;
+}
+
+.account-calendar .react-calendar__tile:not(.react-calendar__tile--neighboringMonth).sunday .tile-day {
+  color: red;
+}
+
+.account-calendar .react-calendar__tile--neighboringMonth .tile-day {
+  opacity: 0.4;
+  color: #aaa !important;
+}
+
+.account-calendar .tile-day.neighboring {
+  opacity: 0.4;
+  color: #aaa !important;
+}
+
+.account-calendar .tile-day.holiday.neighboring {
+  color: #aaa !important;
+}

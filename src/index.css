@@ -1,0 +1,91 @@
+/* 왼쪽 사이드바 스타일링 */
+.index-left-header {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.index-left-title {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 0.5rem;
+}
+
+.index-left-subtitle {
+    font-size: 0.9rem;
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 1rem;
+}
+
+.index-left-description {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #495057;
+    margin-bottom: 1.5rem;
+    text-align: left;
+}
+
+.index-left-section {
+    margin-bottom: 1.5rem;
+}
+
+.index-left-section-title {
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+    border-left: 3px solid #3498db;
+    padding-left: 0.8rem;
+}
+
+.index-left-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.index-left-feature-item {
+    padding: 0.6rem 0;
+    border-bottom: 1px solid #ecf0f1;
+    font-size: 0.9rem;
+    color: #5a6c7d;
+    position: relative;
+    padding-left: 1.2rem;
+}
+
+.index-left-feature-item:before {
+    content: "•";
+    color: #3498db;
+    font-weight: bold;
+    position: absolute;
+    left: 0;
+}
+
+.index-left-feature-item:last-child {
+    border-bottom: none;
+}
+
+.index-left-tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.8rem;
+}
+
+.index-left-tech-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 0.2rem 0.6rem;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 500;
+}
+
+.index-left-footer {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-size: 0.8rem;
+    color: #95a5a6;
+    font-style: italic;
+}

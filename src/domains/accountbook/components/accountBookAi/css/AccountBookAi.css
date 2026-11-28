@@ -1,0 +1,126 @@
+/* AccountBookAi 페이지의 루트 컨테이너에만 적용되는 스타일 */
+.ai-page-wrapper.container {
+  height: calc(100dvh - 56px - 25px);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* Add position: relative to act as a container for the absolute-positioned input form */
+.chat-page-container {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  position: relative; /* Make this the positioning context */
+}
+
+.message-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  -webkit-overflow-scrolling: touch;
+  /* Add padding to the bottom to avoid being covered by the fixed input */
+  padding-bottom: 70px; /* Input height (60px) + some space (10px) */
+}
+
+.message-container {
+  display: flex;
+  align-items: flex-end;
+  gap: 8px;
+  max-width: 85%;
+  margin-bottom: 12px;
+}
+
+.message-bubble {
+  padding: 10px 15px;
+  border-radius: 18px;
+  word-wrap: break-word;
+  line-height: 1.5;
+  font-size: 0.9rem;
+  white-space: pre-line;
+}
+
+/* AI Messages */
+.ai-container {
+  align-self: flex-start;
+}
+.ai-message {
+  background-color: #ffffff;
+  border: 1px solid #e9e9e9;
+  border-top-left-radius: 5px;
+}
+
+.ai-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #5EB641;
+  flex-shrink: 0;
+}
+
+/* User Messages */
+.user-container {
+  align-self: flex-end;
+}
+.user-message {
+  background-color: #5EB641;
+  color: white;
+  border-top-right-radius: 5px;
+}
+
+.chat-input-form {
+  /* Fix the form to the bottom of the .chat-page-container */
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+
+  /* Keep original styling */
+  height: 60px;
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  border-top: 1px solid #e0e0e0;
+  background-color: #ffffff;
+  padding-bottom: env(safe-area-inset-bottom);
+  box-sizing: border-box; /* Ensure padding is included in the width/height */
+}
+
+.chat-input-form input {
+  flex-grow: 1;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 10px 15px;
+  margin-right: 10px;
+}
+
+.chat-input-form input:focus {
+  outline: none;
+  border-color: #5EB641;
+  box-shadow: 0 0 0 2px rgba(94, 182, 65, 0.2);
+}
+
+.chat-input-form button {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  border: none;
+  background-color: #5EB641;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s;
+}
+
+.chat-input-form button:disabled {
+  background-color: #a5d8a5;
+}

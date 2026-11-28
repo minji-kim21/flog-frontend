@@ -1,0 +1,140 @@
+/*추가*/
+
+/* MyBodyInfo.css */
+
+.body-info-all-box {
+    padding: 0.5rem 0;
+    margin: 0 0.5rem;
+    /*background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);*/
+    /*border-radius: 20px;*/
+}
+
+.body-info-card {
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    border-radius: 16px;
+    padding: 20px 15px;
+    margin: 0 8px;
+    box-shadow: 5px 5px 0px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.body-info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(180deg, #4facfe 0%, #00f2fe 100%);
+}
+
+/*.body-info-card:hover {*/
+/*    transform: translateY(-5px);*/
+/*    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);*/
+/*}*/
+
+.body-info-card:nth-child(1)::before {
+    /*background: linear-gradient(90deg, #ff6b6b 0%, #ff8e53 100%);*/
+    background: linear-gradient(90deg, #8884d8 0%, #6366f1 100%);
+}
+
+.body-info-card:nth-child(2)::before {
+    /*background: linear-gradient(90deg, #4ecdc4 0%, #44a08d 100%);*/
+    background: linear-gradient(90deg, #84d5d8 0%, #06b6d4 100%);
+}
+
+.body-info-card:nth-child(3)::before {
+    /*background: linear-gradient(90deg, #a8edea 0%, #fed6e3 100%);*/
+    background: linear-gradient(90deg, #d88484 0%, #f87171 100%);
+}
+
+/* 각 카드별 색상 그림자 */
+/*.body-info-card:nth-child(1) {*/
+/*    box-shadow: 0 4px 20px rgba(136, 132, 216, 0.2);*/
+/*}*/
+
+/*.body-info-card:nth-child(2) {*/
+/*    box-shadow: 0 4px 20px rgba(132, 213, 216, 0.2);*/
+/*}*/
+
+/*.body-info-card:nth-child(3) {*/
+/*    box-shadow: 0 4px 20px rgba(216, 132, 132, 0.2);*/
+/*}*/
+
+.body-value {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 5px;
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+}
+
+.body-value .unit {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #718096;
+}
+
+.body-label {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #4a5568;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-top: 8px;
+}
+
+.body-info-row {
+    display: flex;
+    gap: 0;
+    margin: 0 -8px;
+}
+
+.no-data {
+    color: #cbd5e0;
+    font-size: 2.2rem;
+    font-weight: 300;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .body-info-container {
+        padding: 15px;
+        margin: 0 10px 20px 10px;
+    }
+
+    .body-info-card {
+        margin: 0 4px;
+        padding: 15px 10px;
+    }
+
+    .body-value {
+        font-size: 1.8rem;
+    }
+
+    .body-label {
+        font-size: 0.8rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .body-info-row {
+        gap: 8px;
+        margin: 0;
+    }
+
+    .body-info-card {
+        margin: 0;
+        padding: 12px 8px;
+    }
+
+    .body-value {
+        font-size: 1.6rem;
+    }
+}

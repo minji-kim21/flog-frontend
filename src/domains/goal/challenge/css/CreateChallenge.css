@@ -1,0 +1,148 @@
+.form-section {
+  margin-bottom: 1.5rem;
+}
+
+.form-row {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.required {
+  color: red;
+  margin-left: 0.2rem;
+}
+
+.form-create-input {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 0.46rem;
+  background-color: #fff;
+  box-sizing: border-box;
+}
+
+.form-create-input:focus {
+  outline: none;
+  border-color: #464646;
+  /* 원하는 포커스 색상 */
+  box-shadow: none;
+  /* 필요 시 그림자 제거 */
+}
+
+.challenge-category-wrapper {
+  margin-left: -0.5rem;
+  margin-right: -0.5rem;
+  display: flex;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  gap: 0.5rem;
+  padding-bottom: 0.4rem;
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+.challenge-category-wrapper::-webkit-scrollbar {
+  display: none;
+  /* Chrome, Safari */
+}
+
+.challenge-category {
+  flex: 0 0 auto;
+  padding: 0.34rem 0.8rem;
+  border-radius: 1.06rem;
+  border: 1px solid #ddd;
+  background-color: #fff;
+  color: #000;
+  font-size: 0.95rem;
+  font-weight: 360;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.challenge-category.active {
+  background-color: #000;
+  color: #fff;
+  border: 1px solid #000;
+}
+
+/* 입력창 전체 wrapper (기준점 역할) */
+.deposit-input-wrapper {
+  position: relative;
+  width: 100%;
+  margin-top: 1rem;
+}
+
+/* 밑줄만 있는 입력창 */
+.deposit-input {
+  width: 100%;
+  border: none;
+  border-bottom: 2px solid #000;
+  outline: none;
+  font-size: 1.65rem;
+  font-weight: 600;
+  text-align: center;
+  padding: 0 2.5rem 0.5rem 0.5rem;  /* 오른쪽 여백 확보 */
+  background-color: transparent;
+}
+
+/* '원' 단위 고정 표시 */
+.deposit-unit {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  font-weight: 600;
+  color: #000;
+  pointer-events: none; /* 클릭 안 되게 */
+}
+.form-switch input[type="checkbox"] {
+  width: 40px;
+  height: 20px;
+  accent-color: #000;
+}
+/*  */
+.check-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.7em;
+  margin-bottom: 0.7em;
+}
+
+.custom-checkbox {
+  margin-top: 0.18em;
+  appearance: none;
+  -webkit-appearance: none;
+  width: 1.25em;
+  height: 1.25em;
+  border: 2px solid #111;
+  border-radius: 4px;
+  background: #fff;
+  cursor: pointer;
+  position: relative;
+  vertical-align: middle;
+}
+
+.custom-checkbox:checked {
+  background: #fff;
+  border-color: #111;
+}
+
+.custom-checkbox:checked::after {
+  content: "✔";
+  color: #111;
+  font-size: 1.08em;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -60%);
+  font-weight: 900;
+  pointer-events: none;
+}
+
+.custom-label {
+  font-size: 1rem;
+  line-height: 1.45;
+}

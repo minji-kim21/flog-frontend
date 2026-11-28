@@ -1,0 +1,57 @@
+.register-cursor-point{
+    cursor: pointer;
+}
+
+.register-button{
+    width: 100%;
+    background-color: #00A651;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: 0.5rem 2.45rem;
+    margin-top: 0.7rem;
+    margin-right: 0.38rem;
+    transition: background-color 0.2s;
+}
+.register-button:hover {
+    background-color: #009247; /* 약간 어두운 초록 */
+    color: white;
+}
+.register-button:active,
+.register-button:focus,
+.register-button:focus-visible {
+    background-color: #007f3a; /* 더 어두운 초록 */
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+.register-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.register-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 1.8rem 2rem 0rem 2rem;
+    background: white;
+    border-radius: 10px;
+}
+
+.register-box .row {
+    margin-top: 0.5rem;
+}
+.force-margin{
+    margin-top: 0!important;
+}
+
+input::placeholder {
+    font-size: 0.85rem;
+    color: #999;
+}
+
+.invalid-feedback,
+.valid-feedback {
+  padding-left: 0.2rem;
+}

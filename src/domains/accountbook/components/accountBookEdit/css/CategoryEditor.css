@@ -1,0 +1,9 @@
+.category-editor-trigger {
+  cursor: pointer;
+  padding: 8px 0; /* 클릭 영역 확보 */
+}
+
+.category-editor-trigger .category-name {
+  color: rgb(105, 105, 105);
+  font-weight: normal;
+}

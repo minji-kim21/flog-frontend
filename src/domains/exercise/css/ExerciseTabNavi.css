@@ -1,0 +1,17 @@
+.menu-tab {
+  display: inline-block;
+  margin: 0.5rem 1rem;
+  padding: 0.2rem 0.7rem;
+  /* border-radius: 15px; */
+  cursor: pointer;
+  border-bottom: 2px solid transparent;
+  font-weight: 500;
+}
+
+.menu-tab.active {
+  border-bottom: 3px solid rgb(5,5,5);
+  /* color: #198754; */
+  color: rgb(5,5,5);
+  /* background-color: rgb(245,245,245); */
+  font-weight: bold;
+}

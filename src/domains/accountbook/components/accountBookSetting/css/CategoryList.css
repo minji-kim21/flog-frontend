@@ -1,0 +1,17 @@
+.category-list-container {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+    position: relative;
+    padding-bottom: 80px; /* 추가 버튼에 가려지지 않도록 여백 추가 */
+    max-width: 375px; /* 모바일 화면 너비에 맞춤 */
+    width: 100%;
+    margin: 0 auto; /* 화면 중앙 정렬 */
+}
+
+.category-list {
+    padding: 0 16px;
+    margin: 0;
+    list-style: none;
+}

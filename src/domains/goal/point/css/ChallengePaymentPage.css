@@ -1,0 +1,191 @@
+.challenge-payment-container {
+    min-height: 100vh;
+    background-color: #fff;
+}
+
+.challenge-payment-loading {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    font-size: 16px;
+}
+
+.challenge-payment-content {
+    padding: 20px;
+}
+
+.challenge-payment-info {
+    margin-bottom: 30px;
+}
+
+.challenge-payment-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.challenge-payment-period {
+    color: #666;
+    font-size: 14px;
+}
+
+.challenge-payment-deposit {
+    margin: 30px 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.challenge-payment-deposit h3 {
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.challenge-payment-deposit p {
+    margin: 0 0 15px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.challenge-payment-amount {
+    font-size: 24px;
+    font-weight: bold;
+    color: #007bff;
+}
+
+.challenge-payment-section h3 {
+    margin: 0 0 20px 0;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.challenge-payment-balance {
+    margin-bottom: 20px;
+}
+
+.challenge-payment-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 16px;
+}
+
+.challenge-payment-current {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+.challenge-payment-divider {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 15px 0;
+}
+
+.challenge-payment-total {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.challenge-payment-sufficient {
+    color: #007bff;
+}
+
+.challenge-payment-insufficient {
+    color: #dc3545;
+}
+
+.challenge-payment-methods {
+    margin-bottom: 20px;
+}
+
+.challenge-payment-method-grid {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.challenge-payment-method-btn {
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: opacity 0.2s;
+}
+
+.challenge-payment-method-btn:hover {
+    opacity: 0.8;
+}
+
+.challenge-payment-npay {
+    flex: 1;
+    background-color: #28a745;
+    color: white;
+}
+
+.challenge-payment-kakao {
+    flex: 1;
+    background-color: #ffeb3b;
+    color: black;
+}
+
+.challenge-payment-card {
+    width: 100%;
+    margin-top: 10px;
+    background-color: white;
+    border: 1px solid #ddd;
+    color: #333;
+}
+
+.challenge-payment-terms {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.challenge-payment-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+.challenge-payment-links a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.challenge-payment-button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.challenge-payment-sufficient-btn {
+    background-color: #007bff;
+    color: white;
+}
+
+.challenge-payment-charge-btn {
+    background-color: #28a745;
+    color: white;
+}
+
+.challenge-payment-button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.challenge-payment-button:disabled {
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}

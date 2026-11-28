@@ -1,0 +1,307 @@
+/* 캘린더 */
+
+.custom-calendar {
+    border: none;
+    background: white;
+    border-radius: 16px;
+    width: 100%;
+    padding: 0;
+}
+
+.custom-calendar .react-calendar {
+    box-shadow: none;
+    padding: 8px;
+}
+
+.custom-calendar .react-calendar__tile {
+    flex: 1 0 calc(100% / 7);
+    max-width: calc(100% / 7);
+    aspect-ratio: 1;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+    border: none;
+    transition: all 0.2s ease;
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    text-decoration: none !important;
+}
+
+/* 평일(월~금) 색상 - 우선순위 조정 */
+.custom-calendar .react-calendar__month-view__days__day:not(:nth-child(7n)):not(:nth-child(7n + 1)):not(.react-calendar__tile--active):not(.react-calendar__tile--now) .tile-day {
+    color: #333333 !important;
+}
+
+.custom-calendar .react-calendar__tile:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: transparent !important;
+}
+
+.custom-calendar .react-calendar__tile:hover {
+    background: transparent !important;
+}
+
+.custom-calendar .react-calendar__tile:enabled:hover {
+    background: transparent !important;
+}
+
+/* 날짜 숫자에만 배경 적용 */
+.custom-calendar .tile-day {
+    line-height: 1.2;
+    text-align: center;
+    width: 2em;
+    height: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: white;
+    transition: all 0.2s ease;
+}
+
+.custom-calendar .tile-wrapper {
+    line-height: 1.1;
+    font-size: 0.85rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+}
+
+/* 선택된 날짜 스타일 - 우선순위 높임 */
+.custom-calendar .react-calendar__tile--active .tile-day {
+    color: #80D028 !important;
+    background: linear-gradient(135deg, #99D95240, #80D02830) !important;
+    font-weight: 600 !important;
+}
+
+/* 오늘 날짜 스타일 - 우선순위 높임 */
+.custom-calendar .react-calendar__tile--now .tile-day {
+    background: linear-gradient(135deg, #80D028, #99D952) !important;
+    color: white !important;
+    font-weight: 600;
+    box-shadow: 0 2px 8px rgba(128, 208, 40, 0.3);
+}
+
+.custom-calendar .react-calendar__tile--now:hover .tile-day {
+    background: linear-gradient(135deg, #6bb022, #85c246) !important;
+    color: white !important;
+}
+
+/* 마우스 호버 효과 */
+/*.custom-calendar .react-calendar__tile:hover:not(.react-calendar__tile--active):not(.react-calendar__tile--now) .tile-day {*/
+/*    background: #99D95225;*/
+/*}*/
+
+/* 네비게이션 버튼 */
+.custom-calendar .react-calendar__navigation {
+    margin-bottom: 4px;
+    padding: 0;
+}
+
+.custom-calendar .react-calendar__navigation button {
+    background: none;
+    color: #80D028;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    padding: 4px 8px;
+    border-radius: 8px;
+    transition: all 0.2s ease;
+    outline: none !important;
+    box-shadow: none !important;
+}
+
+.custom-calendar .react-calendar__navigation button:hover {
+    background: #99D95230;
+    color: #6bb022;
+}
+
+.custom-calendar .react-calendar__navigation button:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: #99D95240 !important;
+    color: #6bb022 !important;
+}
+
+.custom-calendar .react-calendar__navigation button:disabled {
+    background: none;
+    color: #cccccc;
+}
+
+/* 이웃 월 날짜 */
+.custom-calendar .react-calendar__month-view__days__day--neighboringMonth {
+    color: #d0d0d0;
+    opacity: 0.5;
+}
+
+/* 요일 헤더 */
+.custom-calendar .react-calendar__month-view__weekdays__weekday {
+    font-weight: 500;
+    font-size: 0.8rem;
+    padding: 2px 0 4px 0;
+    color: #666;
+}
+
+.custom-calendar .react-calendar__month-view__weekdays__weekday abbr {
+    text-decoration: none;
+}
+
+/* 일요일 요일 헤더 */
+.custom-calendar .react-calendar__month-view__weekdays__weekday:nth-child(1) abbr {
+    color: #ff6b6b;
+    font-weight: 600;
+}
+
+/* 토요일 요일 헤더 */
+.custom-calendar .react-calendar__month-view__weekdays__weekday:nth-child(7) abbr {
+    color: #4dabf7;
+    font-weight: 600;
+}
+
+/* 일요일 날짜 */
+.custom-calendar .react-calendar__month-view__days__day:nth-child(7n + 1):not(.react-calendar__tile--active):not(.react-calendar__tile--now) .tile-day {
+    color: #ff6b6b !important;
+}
+
+/* 토요일 날짜 */
+.custom-calendar .react-calendar__month-view__days__day:nth-child(7n):not(.react-calendar__tile--active):not(.react-calendar__tile--now) .tile-day {
+    color: #4dabf7 !important;
+}
+
+/* 타일 내부 요소들 */
+.custom-calendar .tile-day {
+    line-height: 1.2;
+    text-align: center;
+    width: 2em;
+    height: 2em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background: white;
+    transition: all 0.2s ease;
+}
+
+.custom-calendar .tile-dot {
+    font-size: 0.5rem;
+    color: #80D028;
+    line-height: 0.8;
+    min-height: 0.6em;
+    visibility: visible;
+    margin-top: 1px;
+}
+
+.custom-calendar .tile-dot:empty {
+    visibility: hidden;
+}
+
+/* 운동 기록이 있는 날짜 특별 스타일 */
+.custom-calendar .react-calendar__tile:has(.tile-dot:not(:empty)) {
+    position: relative;
+}
+
+.custom-calendar .react-calendar__tile:has(.tile-dot:not(:empty)):not(.react-calendar__tile--now) .tile-dot {
+    color: #80D028;
+    font-weight: bold;
+}
+
+/* "오늘" 버튼 스타일 */
+.btn-today {
+    background: linear-gradient(135deg, #80D028, #99D952);
+    border: none;
+    border-radius: 8px;
+    padding: 6px 14px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    box-shadow: 0 2px 6px rgba(128, 208, 40, 0.2);
+}
+
+.btn-today:hover {
+    background: linear-gradient(135deg, #6bb022, #85c246);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(128, 208, 40, 0.3);
+}
+
+/* --- 년/월/10년 단위 보기 스타일 --- */
+
+/* 년도 보기(월 선택) 화면 */
+.custom-calendar .react-calendar__year-view__months__month {
+    flex: 1 0 25% !important;
+    width: 25% !important;
+    max-width: 25% !important;
+    margin: 0 !important;
+    padding: 10px 2px !important;
+    border-radius: 8px !important;
+    border: none !important;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    outline: none !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    background: white;
+}
+
+.custom-calendar .react-calendar__year-view__months__month:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: #99D95240 !important;
+    color: #6bb022 !important;
+}
+
+/* 10년 단위 보기(년도 선택) 화면 */
+.custom-calendar .react-calendar__decade-view__years__year,
+.custom-calendar .react-calendar__century-view__decades__decade {
+    flex: 1 0 25% !important;
+    width: 25% !important;
+    max-width: 25% !important;
+    margin: 0 !important;
+    padding: 10px 2px !important;
+    border-radius: 8px !important;
+    border: none !important;
+    font-size: 0.85rem;
+    transition: all 0.2s ease;
+    outline: none !important;
+    box-shadow: none !important;
+    box-sizing: border-box !important;
+    background: white;
+}
+
+.custom-calendar .react-calendar__decade-view__years__year:focus,
+.custom-calendar .react-calendar__century-view__decades__decade:focus {
+    outline: none !important;
+    box-shadow: none !important;
+    background: #99D95240 !important;
+    color: #6bb022 !important;
+}
+
+/* 년/월/10년 단위 버튼 호버 효과 */
+.custom-calendar .react-calendar__year-view__months__month:hover,
+.custom-calendar .react-calendar__decade-view__years__year:hover,
+.custom-calendar .react-calendar__century-view__decades__decade:hover {
+    background: linear-gradient(135deg, #99D95250, #80D02840) !important;
+    color: #6bb022 !important;
+    transform: translateY(-1px);
+}
+
+/* 현재 선택된 항목 */
+.custom-calendar .react-calendar__tile--hasActive {
+    background: linear-gradient(135deg, #99D95240, #80D02830) !important;
+    color: #80D028 !important;
+    font-weight: 600;
+}

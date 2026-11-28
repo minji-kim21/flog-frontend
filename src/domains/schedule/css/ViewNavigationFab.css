@@ -1,0 +1,211 @@
+.view-navigation-fab {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+  z-index: 1000;
+}
+
+.view-navigation-fab__options {
+  position: absolute;
+  bottom: 10px;
+  left: 85%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  z-index: 1001;
+}
+
+.view-navigation-fab__option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(20px) scale(0.8);
+  transition: all 0.2s ease;
+  margin-bottom: 8px;
+}
+
+.view-navigation-fab.open .view-navigation-fab__option {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.view-navigation-fab__option-button {
+  min-width: 80px;
+  height: 40px;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  background: white;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  padding: 0 16px;
+  white-space: nowrap;
+}
+
+.view-navigation-fab__option-button:hover {
+  border-color: #7ed321;
+  color: #7ed321;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.view-navigation-fab__option-button:active {
+  transform: scale(0.95);
+}
+
+.view-navigation-fab__option-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.view-navigation-fab__option-button:hover::before {
+  opacity: 1;
+}
+
+.view-navigation-fab__option-label {
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.view-navigation-fab__option-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  background: #f8f9fa;
+}
+
+.view-navigation-fab__option-button:active {
+  transform: scale(0.95);
+}
+
+.view-navigation-fab__option-icon {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.view-navigation-fab__option-label {
+  background: white;
+  color: #333;
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+  pointer-events: none;
+}
+
+.view-navigation-fab__main-button {
+  padding: 0.8rem 2rem;
+  background: #7ed321;
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 32px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.view-navigation-fab__main-button:hover {
+  background: #6bc918;
+  transform: translateY(-1px);
+}
+
+.view-navigation-fab__main-button:active {
+  transform: scale(0.95);
+  background: #5aa114;
+}
+
+.view-navigation-fab__main-icon {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.view-navigation-fab__main-icon.rotated {
+  transform: rotate(45deg);
+}
+
+/* Smooth animations for opening/closing */
+.view-navigation-fab__option:nth-child(1) {
+  transition-delay: 0ms;
+}
+
+.view-navigation-fab__option:nth-child(2) {
+  transition-delay: 50ms;
+}
+
+.view-navigation-fab__option:nth-child(3) {
+  transition-delay: 100ms;
+}
+
+.view-navigation-fab.open .view-navigation-fab__option:nth-child(1) {
+  transition-delay: 100ms;
+}
+
+.view-navigation-fab.open .view-navigation-fab__option:nth-child(2) {
+  transition-delay: 50ms;
+}
+
+.view-navigation-fab.open .view-navigation-fab__option:nth-child(3) {
+  transition-delay: 0ms;
+}
+
+/* Responsive adjustments */
+/* @media (max-width: 768px) {
+  .view-navigation-fab {
+    right: 15px;
+    top: 180px;
+  }
+  
+  .view-navigation-fab__main-button {
+    width: 55px;
+    height: 55px;
+    font-size: 22px;
+  }
+  
+  .view-navigation-fab__option-button {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
+  
+  .view-navigation-fab__option-label {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+} */

@@ -1,0 +1,44 @@
+.icon-size-info{
+    font-size: 1.22rem;
+}
+
+.icon-size-bell{
+    font-size: 1.3rem;
+}
+
+.common-cursor{
+    cursor: pointer;
+}
+
+/* Add proper padding for logo spacing */
+/* .container .row.py-2 {
+    padding-left: 1rem;
+    padding-right: 1rem;
+} */
+
+/* src/components/css/TopNavigation.css */
+
+.common-dropdown-menu-container {
+    position: absolute; /* 부모 요소(position-relative)를 기준으로 위치 지정 */
+    top: 100%; /* 부모 요소 바로 아래에 위치 */
+    right: 0;
+    width: 150px; /* 드롭다운 메뉴 너비 */
+    background-color: #fff;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    z-index: 9990;
+    padding: 10px 0;
+    margin-top: 5px;
+}
+
+.common-dropdown-item {
+    display: block;
+    padding: 8px 15px;
+    text-decoration: none;
+    color: #333;
+}
+
+.common-dropdown-item:hover {
+    background-color: #f0f0f0;
+}

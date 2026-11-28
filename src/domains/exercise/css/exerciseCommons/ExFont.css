@@ -1,0 +1,97 @@
+.ex-sm-font{
+    font-size: 0.8rem;
+    color: rgb(105, 105, 105);
+}
+
+.ex-default-color{
+    color: rgb(105, 105, 105);
+}
+
+.ex-cursor{
+    cursor: pointer;
+}
+
+.ex-bottom-padding{
+    padding-bottom: 5rem;
+}
+
+.ex-sm-btn{
+    font-size: 0.8rem;
+}
+
+.ex-fs-11{
+    font-size: 1.1rem;
+}
+
+.ex-exercise-record-log-index{
+    font-weight: bold;
+    /* color: rgb(255, 165, 92); */
+}
+
+.ex-exercise-record-log-text{
+    font-size: 0.8rem;
+}
+
+.ex-exercise-record-log-bg{
+    background-color: rgb(245, 245, 245);
+    border-radius: 5px;
+    padding: 0 0.5rem;
+}
+
+
+
+.ex-exercise-record-log-title{
+    font-weight: bold;
+    color: black;
+}
+
+.ex-exercise-record-log-sector{
+    background-color: #e3f2fd;
+    color: #1976d2;
+    font-weight: 600;
+    font-size: 0.75rem;
+    border-radius: 12px;
+    padding: 0.1rem 0.5rem;
+    margin-left: 0.2rem;
+}
+
+
+.ex-exercise-record-log-set{
+    display: flex; /* Flexbox 활성화 */
+    justify-content: space-around; /* 또는 space-between, flex-start 등 */
+    align-items: center; /* 세로 중앙 정렬 */
+    margin-bottom: 5px; /* 각 세트 줄 간의 간격 */
+    padding: 2px 0;
+}
+
+
+
+
+.ex-exercise-margin-zero{
+    margin: 0.4rem 0rem !important;
+}
+
+
+
+
+
+
+
+
+.ex-user-profile-icon{
+    font-size: 5rem;
+}
+
+.ex-user-nickname{
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+.ex-exercise-logList-hr{
+    height: 5px;
+    background-color: #f0f2f5;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.1);
+    border: none;           
+    margin: 20px 0;  
+}

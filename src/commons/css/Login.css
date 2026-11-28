@@ -1,0 +1,117 @@
+.login-button{
+    background-color: #00A651;
+    color: white;
+    border: 0;
+    padding: 0.5rem 0.75rem;
+    margin-top: 0.7rem;
+    transition: background-color 0.2s;
+}
+
+.login-button:hover {
+    background-color: #009247; /* 약간 어두운 초록 */
+    color: white;
+}
+
+.login-button:active,
+.login-button:focus,
+.login-button:focus-visible {
+    background-color: #007f3a; /* 더 어두운 초록 */
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.login-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-box {
+    width: 100%;
+    max-width: 400px;
+    padding: 0rem 2rem 0rem 2rem;
+    background: white;
+    border-radius: 10px;
+}
+
+.form-group {
+  position: relative;
+  margin-top: 0.7rem;
+}
+
+.form-control-custom {
+  padding: 1rem 0.75rem 0.25rem 0.75rem;
+}
+
+.form-label-custom {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  color: #6c757d;
+  background: white;
+  padding: 0 0.25rem;
+  transition: all 0.2s ease;
+  pointer-events: none;
+}
+
+.form-control-custom:focus + .form-label-custom,
+.form-control-custom:not(:placeholder-shown) + .form-label-custom {
+  top: -0.6rem;
+  left: 0.6rem;
+  font-size: 0.85em;
+  color: #495057;
+}
+
+.complete-button{
+    margin-top: 1em;
+    border: 0;
+    padding: 0.5em 1em;
+    background-color: black;
+    color: white;
+}
+
+.fixed-bottom-button{
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    z-index: 999;
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+
+/* 소셜로그인 */
+.social-login-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-login-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    background-color: #f0f0f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.social-login-button:hover {
+    background-color: #e0e0e0;
+}
+
+.social-login-icon {
+    width: 50px;
+    height: 50px;
+}
+
+.cursor{
+    cursor: pointer;
+}

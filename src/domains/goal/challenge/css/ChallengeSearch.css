@@ -1,0 +1,71 @@
+
+ .top-challenge-search-bar {
+    position: sticky;
+    top: 0;
+    background-color: white;
+    z-index: 1000;
+    min-width: 373px;
+    max-width: 425px;
+    margin: 0 auto;
+    padding-top: 0.56rem; /* 상단 패딩 추가 */
+    padding-bottom: 0.52rem; /* 하단 패딩 추가 */
+    transition: background-color 0.3s ease; /* 부드러운 전환 효과 */
+}
+
+/* 스크롤 시 배경을 검색창 색상으로 변경 */
+.top-challenge-search-bar.scrolled {
+    /* background-color: #f8f9fa; */
+    background-color: white;
+}
+
+/* 검색창 스타일 */
+.search-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.search-fake-input {
+    flex: 1;
+    padding: 0.65rem 1rem;
+    border-radius: 24px;
+    border: 1px solid #666666;
+    font-size: 0.95rem;
+    color: #666;
+    /* background-color: #f8f9fa; */
+    background-color: white;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    transition: all 0.3s ease; /* 부드러운 전환 효과 */
+}
+
+/* 스크롤 시 검색창을 흰색으로 변경 */
+.top-challenge-search-bar.scrolled .search-fake-input {
+    background-color: white;
+    border-color: #666666;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.search-fake-input:hover {
+    border-color: #ccc;
+    background-color: #fff;
+    transform: translateY(-1px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+/* 스크롤된 상태에서 hover 시에도 흰색 유지 */
+.top-challenge-search-bar.scrolled .search-fake-input:hover {
+    background-color: white;
+    border-color: #bbb;
+}
+
+.search-fake-input span {
+    flex: 1;
+}
+
+.search-fake-input svg {
+    opacity: 0.5;
+}

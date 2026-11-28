@@ -1,0 +1,135 @@
+/* 달력 크기 키우기 및 전체 스타일 (account-calendar 제거, m-calendar만) */
+.m-calendar {
+  width: 100% !important;  /* 약간 더 넓게 조정 */
+  max-width: 100% !important;
+  height: auto !important;
+  margin-bottom: -15px !important;
+  font-size: 1.2rem !important;
+  padding: 14px !important;
+  border: none !important; /* 전체 달력 테두리 제거 */
+  font-family: 'Apple SD Gothic Neo', 'Segoe UI', Roboto, sans-serif !important;
+}
+
+.m-calendar .react-calendar__month-view__days__day--neighboringMonth {
+  opacity: 0.4 !important;
+}
+
+.m-calendar .react-calendar__month-view__weekdays {
+  display: none !important;
+}
+
+/* 날짜 타일 크기 및 스타일 */
+.m-calendar .react-calendar__tile {
+  height: 50px !important;
+  width: 55px !important;
+  max-width: 55px !important;
+  padding: 6px 0 !important;
+  font-size: 0.8rem !important;
+  border: none !important;
+  color: black !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+  padding-top: 6px !important;
+  position: relative;
+
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+}
+
+/* now 타일 스타일 */
+.m-calendar .react-calendar__tile--now {
+  background: #ffffff !important;
+  color: #00A651 !important; 
+  /* font-weight: bold !important; */
+  border-radius: 16px !important;
+}
+
+/* active 타일 스타일 */
+.m-calendar .react-calendar__tile--active {
+  background: #e0ffef !important;
+  color: #00A651 !important;
+  border-radius: 16px !important;
+}
+
+/* 호버 시 배경색 */
+.m-calendar .react-calendar__tile:hover {
+  background: #ffffff;
+  border-radius: 16px !important;
+}
+
+/* 네비게이션 버튼 숨기기 (필요시 보이게 변경) */
+.m-calendar .react-calendar__navigation {
+  display: flex !important;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  background: none !important;
+  border: none !important;
+  padding: 0 8px;
+}
+
+.m-calendar .react-calendar__month-view__weekdays__weekday abbr {
+  color: #000000ab; /* 다른 요일은 검정색 */
+}
+
+/* 네비게이션 버튼 스타일 (show할 경우 참고) */
+.m-calendar .react-calendar__navigation button {
+  background: #ffffff !important;
+  color: #666666 !important;
+  border: none !important;
+  padding: 6px 12px !important;
+  border-radius: 6px !important;
+  cursor: pointer !important;
+  /* font-weight: bold !important; */
+  font-size: 1rem !important;
+  transition: background-color 0.3s ease;
+}
+
+/* 점 마커 스타일 */
+.m-calendar .tile-dot {
+  font-size: 0.6rem !important;
+  color: #00A651 !important;
+  line-height: 1 !important;
+  min-height: 1em !important;
+  visibility: visible !important;
+}
+
+.m-calendar .tile-dot:empty {
+  visibility: hidden !important;
+}
+
+/* 칼로리 텍스트를 날짜 아래에 작게 표시 */
+.calendar-calorie-text {
+  display: block;
+  font-size: 10px;
+  color: #666666;
+  margin-top: 4px;
+  text-align: center;
+  line-height: 1;
+}
+
+/* 오늘(today) hover 제거 */
+.m-calendar .react-calendar__tile.today:hover {
+  background: #e0ffef !important; /* 원래 today 배경 유지 */
+  color: #00A651 !important;
+  border-radius: 16px !important;
+}
+
+/* 요일 색상 지정 */
+.m-calendar .react-calendar__month-view__weekdays__weekday:nth-child(7) abbr {
+  color: rgb(70, 70, 207) !important;   /* 토요일 */
+}
+.m-calendar .react-calendar__month-view__weekdays__weekday:nth-child(1) abbr {
+  color: red !important;    /* 일요일 */
+}
+
+/* 날짜 숫자 자체 색상 변경 (토/일) */
+.m-calendar .react-calendar__month-view__days__day:nth-child(7n) {
+  color: rgb(70, 70, 207) !important;   /* 토요일 */
+}
+.m-calendar .react-calendar__month-view__days__day:nth-child(7n+1) {
+  color: red !important;    /* 일요일 */
+}

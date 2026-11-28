@@ -1,0 +1,13 @@
+.recurrence-info-container {
+  margin-bottom: 30px;
+}
+
+.recurrence-info-label {
+  font-weight: 500;
+  color: rgb(105, 105, 105);
+  font-size: 16px;
+}
+
+.recurrence-info-details {
+  margin-left: 40px; /* 아이콘과 일치하도록 들여쓰기 */
+}

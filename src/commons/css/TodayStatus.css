@@ -1,0 +1,71 @@
+.quick-action-card-title,
+.quick-action-card-subtitle {
+    white-space: normal;
+    word-break: keep-all;
+}
+.today-status-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.today-status-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, #dee2e6, transparent);
+}
+
+.today-status-card {
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.today-status-item {
+    padding: 0.75rem 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.today-status-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.today-status-item:first-child {
+    padding-top: 0;
+}
+
+.today-status-emoji {
+    font-size: 1.1rem;
+}
+
+.today-status-img {
+    width: 20px;
+    height: 20px;
+}
+
+.today-status-label {
+    color: #495057;
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.today-status-icon {
+    font-size: 1rem;
+}
+
+.today-status-text {
+    color: #6c757d;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.today-status-count {
+    color: #495057;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.today-status-progress {
+    margin-top: 0.3rem;
+}

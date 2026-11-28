@@ -1,0 +1,150 @@
+/* BodyCharts.css */
+
+/* 전체 차트 영역 */
+.ex-bodyCharts-wrapper {
+    font-family: 'Segoe UI', 'Roboto', 'Helvetica Neue', sans-serif;
+    background-color: #ffffff;
+    /*border: 1px solid #e2e8f0;*/
+    border-radius: 12px;
+    padding: 20px;
+    position: relative;
+}
+
+/* 제목 스타일 */
+.ex-bodyCharts-weight-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0 0 20px 0;
+    color: #4a5568;
+    padding: 12px 20px;
+    /*background: #f8fafc;*/
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.ex-bodyCharts-weight-title i {
+    font-size: 14px;
+}
+
+/* 드롭다운 메뉴 */
+.ex-bodyCharts-menu {
+    position: absolute;
+    top: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    margin: 0;
+    padding: 8px 0;
+    z-index: 1000;
+    min-width: 180px;
+}
+
+.ex-bodyCharts-menu li {
+    padding: 12px 20px;
+    cursor: pointer;
+    color: #4a5568;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.ex-bodyCharts-menu li:hover {
+    background-color: #f1f5f9;
+    color: #2d3748;
+}
+
+/* 차트 컨테이너 */
+.ex-bodyCharts-wrapper .recharts-wrapper {
+    margin-top: 10px;
+}
+
+/* X, Y축 눈금 텍스트 */
+.ex-bodyCharts-tick {
+    font-size: 12px;
+    fill: #718096;
+    font-weight: 500;
+}
+
+/* 툴팁 스타일 */
+.ex-bodyCharts-tooltip {
+    background: white !important;
+    border: 1px solid #e2e8f0 !important;
+    border-radius: 8px !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15) !important;
+    padding: 12px !important;
+}
+
+.ex-bodyCharts-tooltip-label {
+    font-weight: 600;
+    color: #2d3748;
+    margin-bottom: 4px;
+    font-size: 13px;
+}
+
+.ex-bodyCharts-tooltip-item {
+    color: #4a5568 !important;
+    font-weight: 500;
+    font-size: 12px;
+}
+
+/* 라인 스타일 */
+.ex-bodyCharts-line {
+    stroke-width: 2;
+}
+
+/* 점(dot) 스타일 */
+.ex-bodyCharts-dot {
+    r: 3;
+    fill: #8884d8;
+    stroke: white;
+    stroke-width: 1;
+}
+
+/* 데이터가 없을 때 문구 */
+.ex-bodyCharts-no-data{
+    text-align: center;
+    color: #a0aec0;
+    font-size: 14px;
+    margin: 3rem 0;
+}
+
+/* 포커스 제거 */
+.ex-bodyCharts-wrapper:focus,
+.ex-bodyCharts-wrapper *:focus {
+    outline: none;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 768px) {
+    .ex-bodyCharts-wrapper {
+        padding: 15px;
+        margin: 0 10px;
+    }
+
+    .ex-bodyCharts-weight-title {
+        font-size: 16px;
+        padding: 10px 15px;
+    }
+
+    .ex-bodyCharts-menu {
+        min-width: 160px;
+    }
+}
+
+@media (max-width: 576px) {
+    .ex-bodyCharts-wrapper {
+        padding: 12px;
+    }
+
+    .ex-bodyCharts-weight-title {
+        font-size: 15px;
+    }
+}

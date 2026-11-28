@@ -1,0 +1,40 @@
+.insert-modal-option {
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease-in-out;
+  width: 100px;
+  z-index: 9999;
+}
+
+.insert-modal-option:hover {
+  background-color: #f8f9fa;
+}
+
+.insert-modal-option p {
+  margin-top: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+/* 모달 전체 래퍼(오버레이 포함) */
+.insert-modal, .insert-modal-backdrop, .insert-modal-overlay {
+  position: fixed;       /* 화면 전체 덮기 */
+  inset: 0;
+  z-index: 2000;         /* 네비보다 위/아래 원하는 대로 조절 */
+}
+
+/* 실제 흰 박스(모달 컨텐츠) */
+.insert-modal-container {
+  position: fixed;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2001;         /* 오버레이 위 */
+}
+
+/* 하단 네비가 오버레이에 ‘하얗게’ 보이는 게 싫다면 네비를 오버레이 위로 */
+.bottom-navigation, .bottom-nav {
+  position: relative;     /* z-index 활성화 */
+  z-index: 3000;          /* 모달 오버레이보다 높게 */
+}

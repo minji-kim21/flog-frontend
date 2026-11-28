@@ -1,0 +1,41 @@
+.quick-action-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.quick-action-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, #dee2e6, transparent);
+}
+
+.quick-action-card {
+    border: 2px solid;
+    border-radius: 12px;
+    transition: all 0.2s ease;
+    min-height: 120px;
+}
+
+.quick-action-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.quick-action-icon {
+    font-size: 2rem;
+    line-height: 1;
+}
+
+.quick-action-card-title {
+    color: #212529;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin: 0;
+}
+
+.quick-action-card-subtitle {
+    color: #6c757d;
+    font-size: 0.75rem;
+    line-height: 1.2;
+}

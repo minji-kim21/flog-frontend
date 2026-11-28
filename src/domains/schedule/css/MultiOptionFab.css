@@ -1,0 +1,208 @@
+.multi-option-fab {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  margin: 1.5rem 0;
+  z-index: 1000;
+}
+
+.multi-option-fab__options {
+  position: absolute;
+  bottom: -60px;
+  left: 15%;
+  transform: translateX(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  z-index: 1001;
+}
+
+.multi-option-fab__option {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  opacity: 0;
+  transform: translateY(20px) scale(0.8);
+  transition: all 0.2s ease;
+  margin-bottom: 8px;
+}
+
+.multi-option-fab.open .multi-option-fab__option {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+.multi-option-fab__option-button {
+  min-width: 80px;
+  height: 40px;
+  border-radius: 20px;
+  border: 2px solid #ddd;
+  background: white;
+  color: #666;
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  padding: 0 16px;
+  white-space: nowrap;
+}
+
+.multi-option-fab__option-button:hover {
+  border-color: #7ed321;
+  color: #7ed321;
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.multi-option-fab__option-button:active {
+  transform: scale(0.95);
+}
+
+.multi-option-fab__option-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.multi-option-fab__option-button:hover::before {
+  opacity: 1;
+}
+
+.multi-option-fab__option-label {
+  background: rgba(255, 255, 255, 0.95);
+  color: #333;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.multi-option-fab__option-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(126, 211, 33, 0.1);
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.15s ease;
+}
+
+.multi-option-fab__option-button:hover::before {
+  transform: scale(1);
+}
+
+.multi-option-fab__option-button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.15);
+}
+
+.multi-option-fab__option-button:active {
+  transform: scale(0.95);
+}
+
+.multi-option-fab__option-icon {
+  position: relative;
+  z-index: 1;
+}
+
+.multi-option-fab__option-label {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 8px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  white-space: nowrap;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transform: translateX(-8px);
+}
+
+.multi-option-fab__main-button {
+  padding: 0.8rem 2rem;
+  background: #7ed321;
+  color: #fff;
+  border: none;
+  outline: none;
+  border-radius: 32px;
+  font-weight: bold;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.multi-option-fab__main-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  transform: scale(0);
+  transition: transform 0.15s ease;
+}
+
+.multi-option-fab__main-button:hover::before {
+  transform: scale(1);
+}
+
+.multi-option-fab__main-button:hover {
+  background: #6bc918;
+  transform: translateY(-1px);
+}
+
+.multi-option-fab__main-button:active {
+  transform: scale(0.95);
+  background: #5aa114;
+}
+
+.multi-option-fab.open .multi-option-fab__main-button {
+  background: #5aa114;
+  box-shadow: 0 3px 12px rgba(126, 211, 33, 0.3);
+}
+
+.multi-option-fab.open .multi-option-fab__main-button:hover {
+  box-shadow: 0 4px 16px rgba(126, 211, 33, 0.4);
+}
+
+.multi-option-fab__main-icon {
+  font-size: 16px;
+  font-weight: bold;
+  line-height: 1;
+}
+
+.multi-option-fab__main-icon.rotated {
+  transform: rotate(45deg);
+}
+
+/* Reduced animations - no pulse */
+.multi-option-fab.open .multi-option-fab__main-button::after {
+  animation: none;
+}

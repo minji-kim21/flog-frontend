@@ -1,0 +1,417 @@
+/* ChallengeMain.css - 드래그/클릭 구분 처리 추가 */
+
+.challenge-main-container {
+  max-width: 425px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 0 1rem;
+  box-sizing: border-box;
+}
+
+/* Bootstrap row/col 여백 제어 */
+.challenge-main-container .row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.challenge-main-container .col {
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+/* 챌린지 카드 컨테이너 - 드래그/클릭 구분 처리 */
+.challenge-main-card-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 1rem 0.5rem;
+  margin: 0 -0.5rem;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  position: relative;
+}
+
+.challenge-main-card-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* 드래그 스크롤 전용 스타일 */
+.challenge-main-drag-scroll {
+  cursor: grab !important;
+  user-select: none;
+}
+
+.challenge-main-drag-scroll:active {
+  cursor: grabbing !important;
+}
+
+.challenge-main-card {
+  min-width: 240px;
+  max-width: 280px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+  flex-shrink: 0;
+  font-family: 'Pretendard', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* 일반 호버 효과 */
+.challenge-main-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 드래그 중일 때는 호버 효과 및 클릭 비활성화 */
+.challenge-main-card.dragging {
+  pointer-events: none !important;
+  cursor: grabbing !important;
+}
+
+.challenge-main-card.dragging:hover {
+  transform: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* 드래그 컨테이너가 활성화된 상태에서 카드들 */
+.challenge-main-drag-scroll:active .challenge-main-card {
+  pointer-events: none;
+  cursor: grabbing;
+}
+
+.challenge-main-card-image {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  display: block;
+  pointer-events: none; /* 이미지 자체는 항상 드래그 방지 */
+}
+
+.challenge-main-card-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  position: relative;
+  background-color: #fff;
+}
+
+.challenge-main-card-badge {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.challenge-main-badge {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+  min-width: 32px;
+  text-align: center;
+  display: inline-block;
+  border: none;
+  outline: none;
+  box-sizing: border-box;
+  line-height: 1.2;
+}
+
+.challenge-main-badge.sale {
+  background-color: #ff4d4f;
+  position: relative;
+  z-index: 1;
+}
+
+.challenge-main-badge.hot {
+  background-color: #555;
+  position: relative;
+  z-index: 1;
+}
+
+.challenge-main-card-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  line-height: 1.3;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.challenge-main-card-subtitle {
+  font-size: 0.8rem;
+  color: #777;
+  line-height: 1.2;
+}
+
+.challenge-main-card-price {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.challenge-main-card-price .discount {
+  font-size: 0.8rem;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.challenge-main-card-price .final {
+  font-size: 1rem;
+  color: #000;
+  font-weight: bold;
+}
+
+.challenge-main-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.challenge-main-card-tags .tag {
+  background-color: #eef5ff;
+  color: #1a73e8;
+  font-size: 0.7rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+/* 섹션 스타일 */
+.challenge-main-section-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin: 0.4rem 0 0.4rem 0;
+  /* color: #212529; */
+  color: #4d4c4c;
+}
+
+.challenge-main-popular-challenges {
+  margin: 1rem 0;
+}
+
+.challenge-main-popular-challenges .row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  text-decoration: none;
+  color: inherit;
+  cursor: pointer;
+}
+
+.challenge-main-popular-challenges .row:hover {
+  background-color: #e9ecef;
+  text-decoration: none;
+  color: inherit;
+}
+
+/* 클릭 가능한 섹션 스타일 */
+.challenge-main-clickable-section {
+  cursor: pointer;
+  padding: 1rem;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.challenge-main-info-section {
+  background-color: #f8f9fa;
+}
+
+.challenge-main-leader-section {
+  background-color: #fff3cd;
+}
+
+.challenge-main-status-section {
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: background-color 0.2s ease;
+}
+
+.challenge-main-participation {
+  background-color: #e3f2fd;
+}
+
+.challenge-main-verification {
+  background-color: #f3e5f5;
+}
+
+.challenge-main-clickable-section:hover,
+.challenge-main-status-section:hover {
+  opacity: 0.8;
+}
+
+/* 반응형 개선 */
+@media (max-width: 375px) {
+  .challenge-main-container {
+    padding: 0.5rem;
+  }
+  
+  .challenge-main-card {
+    min-width: 260px;
+  }
+}
+
+@media (min-width: 400px) {
+  .challenge-main-card {
+    min-width: 300px;
+  }
+}
+
+/* 터치 디바이스에서는 드래그 대신 터치 스크롤 */
+@media (hover: none) and (pointer: coarse) {
+  .challenge-main-card-container {
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+  }
+  
+  .challenge-main-card {
+    scroll-snap-align: start;
+    pointer-events: auto !important; /* 모바일에서는 항상 클릭 가능 */
+  }
+  
+  .challenge-main-drag-scroll {
+    cursor: default !important;
+  }
+}
+
+/* PC에서 드래그 힌트 */
+@media (hover: hover) and (pointer: fine) {
+  .challenge-main-card-container::after {
+    content: '← 드래그하여 더 보기 →';
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    color: #999;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0.7;
+  }
+  
+  .challenge-main-card-container:hover::after {
+    opacity: 1;
+  }
+}
+/*  0815 */
+
+.challenge-main-icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 1.25rem;
+    padding: 0 0.625rem;
+    max-width: 26.5625rem;
+    margin-left: auto;
+    margin-right: auto;
+    gap: 0.8rem; /* 아이콘 간의 간격, 필요에 따라 조절 */
+}
+
+.challenge-main-icon-item {
+    /* 기존 a 태그의 flex 스타일을 이리로 옮김 */
+    text-decoration: none;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 0;
+    cursor: pointer; /* 클릭 가능한 요소임을 명시 */
+    flex: 1; /* 아이콘이 남는 공간을 균등하게 차지하도록 설정 */
+    min-width: 0; /* flex-basis가 0으로 설정되어 아이템이 줄어들 수 있도록 함 */
+}
+
+
+
+.challenge-main-icon-item .icon-container {
+    width: 4.175rem;
+    height: 4.175rem;
+    background-color: #f0f0f0;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 0.5rem;
+    overflow: visible; /* 배지가 보이도록 visible로 변경 */
+    position: relative; /* 배지를 위한 relative 포지션 추가 */
+}
+
+.challenge-main-icon-item .icon-container img {
+    width: 80%;
+    height: 80%;
+    object-fit: contain;
+}
+
+.challenge-main-icon-item p {
+    margin: 0;
+    font-size: 0.875rem;
+    color: #333;
+    font-weight: 500;
+    line-height: 1.2;
+    white-space: nowrap; /* 텍스트가 줄바꿈되지 않도록 */
+}
+/* 🔴 알림 배지 스타일 수정 */
+.notification-badge {
+    position: absolute;
+    top: -4px;
+    right: -4px;
+    background-color: #ff4444;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: bold;
+    min-width: 1.3rem;
+    height: 1.3rem;
+    border-radius: 0.65rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 0.25rem;
+    box-sizing: border-box;
+    border: 2px solid white;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+    z-index: 10;
+}
+
+/* 배지 애니메이션 효과 (선택사항) */
+.notification-badge {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.1);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* 반응형 대응 */
+@media (max-width: 375px) {
+    .notification-badge {
+        font-size: 0.65rem;
+        min-width: 1.1rem;
+        height: 1.1rem;
+        border-radius: 0.55rem;
+    }
+}

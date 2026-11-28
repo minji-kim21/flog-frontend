@@ -1,0 +1,75 @@
+.m-content-box {
+    width: 100%;
+    padding: 20px;
+    background-color: rgba(255, 255, 255, 0.863);
+    /* border: 1px solid #5cbd8b !important; */
+    border-radius: 8px;
+    box-shadow: 0 1px 2px #ccc;
+    margin: 20px auto;
+}
+
+.m-calorie-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0; /* 기존보다 작게 */
+  margin: 0;       /* 마진 제거 */
+}
+
+.m-add-button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #00A651;
+  padding: 0;      /* 패딩 제거 */
+  margin-left: 8px; /* 아이콘과 텍스트 간 살짝 여백만 */
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+li {
+  padding: 0;
+  margin: 0;
+}
+
+.m-submit-button {
+  color: #00A651;
+  background-color: #ffffff;
+  border: 1px solid #00A651;
+  cursor: pointer;
+  width: 100%;
+  font-weight: 500;
+  padding: 10px 16px;
+  border-radius: 6px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.m-submit-button:hover {
+  background-color: #00A651;
+  color: #ffffff;
+}
+
+.m-submit-button:active {
+  background-color: #007a33; /* 좀 더 진한 초록색 */
+  color: #ffffff;
+  border-color: #007a33;
+}
+
+.m-bottom-sheet {
+  position: fixed;
+  bottom: 56px; /* 하단 바 높이만큼 띄움 */
+  left: 0;
+  right: 0;
+  max-width: 425px;
+  margin: 0 auto; /* 가로 중앙 정렬 */
+  background: white;
+  padding: 16px;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  width: 100%; /* max-width 제한 내에서 꽉 채우기 */
+}

@@ -1,0 +1,32 @@
+/* 각 검색 결과 항목을 감싸는 컨테이너 */
+.search-transaction-item:hover {
+  background-color: #f8f9fa; /* 마우스를 올렸을 때 배경색 변경 */
+  border-radius: 8px;
+}
+
+/* 메모 텍스트 스타일 */
+.search-transaction-item .memo {
+  font-weight: normal;
+  font-size: 0.9rem; /* 폰트 크기를 약간 키워 가독성 확보 */
+  color: rgb(105, 105, 105); /* 기본 텍스트 색상 */
+}
+
+/* 금액 텍스트 스타일 */
+.search-transaction-item .amount {
+  font-weight: normal;
+  font-size: 0.9rem;
+}
+
+/* 수입/지출에 따른 색상 */
+.search-transaction-item .amount.income { color: rgba(3, 106, 196, 1); }
+.search-transaction-item .amount.expense { color: rgba(197, 24, 24, 1); }
+
+/* 검색 결과의 아이콘 컨테이너 스타일 */
+.search-transaction-item .search-icon-container {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}

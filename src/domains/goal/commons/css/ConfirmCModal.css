@@ -1,0 +1,57 @@
+.c-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45);
+  z-index: 1040;
+}
+
+.c-modal {
+  position: fixed;
+  left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 1050;
+  width: min(90vw, 400px);
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.2rem 1rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+.c-modal-title {
+  margin-bottom: .5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111;
+}
+
+.c-modal-desc {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 1rem;
+}
+
+.c-modal-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* 좌우 반반 */
+  gap: .5rem;
+  margin-top: 1rem;
+}
+
+.c-modal-actions .btn {
+  border-radius: 10px;
+  padding: .6rem .8rem;
+  font-weight: 500;
+}
+
+.c-modal-actions .btn-light {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #111;
+}
+
+.c-modal-actions .btn-dark {
+  background: #111;   /* ← 빨간색 위험 버튼 스타일 */
+  border: 1px solid #111;
+  color: #fff;
+}

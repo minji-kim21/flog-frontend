@@ -1,0 +1,256 @@
+/* 헤더 */
+.ex-edit-photo-header {
+    padding: 1rem 0;
+    border-bottom: 1px solid #e9ecef;
+    margin-bottom: 1.5rem;
+}
+
+.ex-edit-photo-back-btn {
+    background: none;
+    border: none;
+    color: #495057;
+    font-weight: 500;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s ease;
+}
+
+.ex-edit-photo-back-btn:hover {
+    color: #212529;
+}
+
+/* 콘텐츠 영역 */
+.ex-edit-photo-content {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* 제목 섹션 */
+.ex-edit-photo-title-section {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.ex-edit-photo-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1.5rem;
+    margin-bottom: 0;
+}
+
+/* 이미지 섹션 */
+.ex-edit-photo-image-section {
+    margin-bottom: 2rem;
+}
+
+.ex-edit-photo-image-container {
+    position: relative;
+    text-align: center;
+    overflow: hidden;
+    border-radius: 12px;
+    border: 2px dashed #dee2e6;
+    transition: all 0.3s ease;
+}
+
+.ex-edit-photo-image-container:hover {
+    border-color: #adb5bd;
+}
+
+.ex-edit-photo-image {
+    width: 100%;
+    max-height: 350px;
+    object-fit: cover;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.ex-edit-photo-image:hover {
+    opacity: 0.8;
+}
+
+.ex-edit-photo-image-overlay {
+    pointer-events: none;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.ex-edit-photo-image-container:hover .ex-edit-photo-image-overlay {
+    opacity: 1;
+}
+
+.ex-edit-photo-image-overlay i {
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.ex-edit-photo-image-overlay span {
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+/* 폼 그룹 */
+.ex-edit-photo-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.ex-edit-photo-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #495057;
+    font-size: 0.95rem;
+}
+
+.ex-edit-photo-textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1rem;
+    line-height: 1.5;
+    resize: vertical;
+    transition: all 0.2s ease;
+    font-family: inherit;
+}
+
+.ex-edit-photo-textarea:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.ex-edit-photo-textarea::placeholder {
+    color: #adb5bd;
+}
+
+/* 체크박스 */
+.ex-edit-photo-checkbox-wrapper {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.5rem;
+}
+
+.ex-edit-photo-checkbox {
+    margin-right: 0.75rem;
+    transform: scale(1.1);
+}
+
+.ex-edit-photo-checkbox-label {
+    color: #495057;
+    font-weight: 500;
+    margin-bottom: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+.ex-edit-photo-checkbox-label i {
+    color: #6c757d;
+}
+
+.ex-edit-photo-help-text {
+    color: #6c757d;
+    font-size: 0.85rem;
+    margin-left: 1.75rem;
+}
+
+/* 버튼 영역 */
+.ex-edit-photo-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-top: 2rem;
+}
+
+.ex-edit-photo-btn {
+    padding: 0.875rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-edit-photo-btn-primary {
+    background: #495057;
+    color: white;
+}
+
+.ex-edit-photo-btn-primary:hover {
+    background: #343a40;
+    transform: translateY(-1px);
+}
+
+.ex-edit-photo-btn-secondary {
+    background: #f8f9fa;
+    color: #6c757d;
+    border: 1px solid #dee2e6;
+}
+
+.ex-edit-photo-btn-secondary:hover {
+    background: #e9ecef;
+    color: #495057;
+    border-color: #adb5bd;
+}
+
+/* 반응형 디자인 */
+@media (max-width: 576px) {
+    .ex-edit-photo-content {
+        max-width: none;
+    }
+    
+    .ex-edit-photo-title {
+        font-size: 1.3rem;
+    }
+    
+    .ex-edit-photo-image {
+        max-height: 280px;
+    }
+    
+    .ex-edit-photo-image-overlay i {
+        font-size: 1.5rem;
+    }
+    
+    .ex-edit-photo-image-overlay span {
+        font-size: 0.8rem;
+    }
+    
+    .ex-edit-photo-help-text {
+        margin-left: 1.5rem;
+    }
+}
+
+/* 포커스 상태 개선 */
+.ex-edit-photo-btn:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(73, 80, 87, 0.2);
+}
+
+.ex-edit-photo-checkbox:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.2);
+}
+
+.ex-edit-photo-asterisk{
+    color: #E34234;
+    font-size: 0.5rem;
+}

@@ -1,0 +1,37 @@
+/* antd FloatButton 대신 사용하는 커스텀 버튼 스타일 */
+.custom-fab-button {
+  /* 위치 */
+  position: fixed;
+  z-index: 100;
+  bottom: 80px;
+  /* 
+    이 계산식은 화면이 넓을 때(>375px) 버튼을 중앙 정렬된 컨테이너의 오른쪽에 맞추고,
+    화면이 좁을 때는 화면 오른쪽 가장자리에서 24px 떨어지게 합니다.
+    max(A, B)는 A와 B 중 더 큰 값을 선택합니다.
+    A = calc(50% - (컨테이너 너비 / 2) + 오른쪽 여백)
+    B = 오른쪽 최소 여백
+   */
+  right: max(calc(50% - 187.5px + 24px), 24px);
+
+  /* 모양 */
+  width: 45px;
+  height: 45px;
+  background-color: black;
+  color: white; /* SVG 아이콘 색상 상속용 */
+  border: none;
+  border-radius: 50%;
+
+  /* 내용 정렬 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* 효과 */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.custom-fab-button:hover {
+  background-color: #333;
+}

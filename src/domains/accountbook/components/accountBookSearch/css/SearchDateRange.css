@@ -1,0 +1,57 @@
+.search-date-range .start-date,
+.search-date-range .end-date {
+  background-color: transparent;
+  border: none;
+  color: rgb(105, 105, 105);
+  font-size: 0.85rem;
+  line-height: 1.5;
+  padding: 0 4px;
+  width: 110px;
+}
+
+.search-date-range .react-datepicker-wrapper {
+  width: auto;
+}
+
+/* Added styles for date-picker-group */
+.search-date-range .date-picker-group {
+  display: flex;
+  flex-wrap: nowrap;
+  gap: 0px;
+  max-width: 50%;
+}
+
+.search-date-range .date-picker-group .react-datepicker-wrapper {
+  flex: 1;
+}
+
+/* Remove calendar icon inside input */
+.search-date-range .start-date::-webkit-calendar-picker-indicator,
+.search-date-range .end-date::-webkit-calendar-picker-indicator {
+  display: none;
+  -webkit-appearance: none;
+}
+
+/* 모든 입력 필드의 baseline 정렬을 동일하게 맞춤 */
+.search-date-range .react-datepicker__input-container input,
+.search-date-range .data-input-wrapper input[type="text"],
+.search-date-range .data-input-wrapper input[type="number"],
+.search-date-range .data-input-wrapper .react-datepicker__input-container input {
+  line-height: 1.5;
+  padding: 0;
+  font-size: 0.9rem;
+  color: rgb(105, 105, 105);
+  background-color: transparent;
+  border: none;
+}
+
+.search-date-range .react-datepicker__input-container input {
+  line-height: 1.5;
+  padding: 0 0px;
+  font-size: 0.8rem;
+  color: rgb(105, 105, 105);
+  background-color: transparent;
+  border: none;
+  width: 110px;
+  
+}

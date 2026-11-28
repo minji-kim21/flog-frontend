@@ -1,0 +1,44 @@
+.home-button{
+    background-color: #00A651;
+    color: white;
+    border: 0;
+    border-radius: 4px;
+    padding: 0.5rem 2.45rem;
+    margin-top: 0.7rem;
+    margin-right: 0.38rem;
+    transition: background-color 0.2s;    
+}
+.home-button:hover {
+    background-color: #009247; /* 약간 어두운 초록 */
+    color: white;
+}
+.home-button:active,
+.home-button:focus,
+.home-button:focus-visible {
+    background-color: #007f3a; /* 더 어두운 초록 */
+    color: white;
+    outline: none;
+    box-shadow: none;
+}
+
+.back-button {
+    background-color: #e1e3e6;
+    color: #6c757d;
+    border: 0;
+    border-radius: 4px;
+    padding: 0.52rem 2.45rem;
+    margin-top: 0.7rem;
+    transition: background-color 0.2s;
+}
+.back-button:hover {
+    background-color: #d1d3d6; /* 약간 어두운 회색 */
+    color: #6c757d;
+}
+.back-button:active,
+.back-button:focus,
+.back-button:focus-visible {
+    background-color: #d1d3d6; /* 더 어두운 회색 */
+    color: #6c757d;
+    outline: none;
+    box-shadow: none;
+}

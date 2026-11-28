@@ -1,0 +1,35 @@
+.day-cell {
+  width: 100%;
+  aspect-ratio: 1 / 1; /* 정사각형 유지 */
+  padding: 4px;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  margin-top: 0cap;
+}
+
+.day-cell.today {
+  background-color: #dff0ff;
+  border: 2px solid #2196f3;
+}
+
+.day-cell.disabled {
+  color: #ccc;
+}
+
+.day-number {
+  font-weight: bold;
+}
+
+.day-amount {
+  font-size: 0.75rem;
+  color: #4caf50;
+}
+
+
+/* Reduce spacing between calendar and transaction list */
+.day-cell {
+  margin-bottom: 0;
+  padding-bottom: 2px;
+}

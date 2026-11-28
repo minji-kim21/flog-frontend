@@ -1,0 +1,160 @@
+/* 모달 백드롭 */
+.ex-action-confirm-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: ex-action-confirm-modal-fadeIn 0.2s ease-out;
+}
+
+/* 모달 콘텐츠 */
+.ex-action-confirm-modal-content {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    max-width: 90vw;
+    animation: ex-action-confirm-modal-slideIn 0.3s ease-out;
+    overflow: hidden;
+}
+
+/* 모달 헤더 */
+.ex-action-confirm-modal-header {
+    padding: 20px 24px 16px 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.ex-action-confirm-modal-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    text-align: center;
+}
+
+/* 모달 본문 */
+.ex-action-confirm-modal-body {
+    padding: 20px 24px;
+    text-align: center;
+}
+
+.ex-action-confirm-modal-body p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* 모달 푸터 */
+.ex-action-confirm-modal-footer {
+    padding: 16px 24px 24px 24px;
+    display: flex;
+    flex-direction: column; /* Stack items vertically */
+    gap: 12px; /* Gap between rows */
+    justify-content: center;
+    align-items: center; /* Center items horizontally */
+}
+
+.ex-action-confirm-modal-top-row {
+    display: flex;
+    gap: 8px;
+    width: 100%; /* Take full width of the footer */
+    justify-content: center;
+}
+
+/* 버튼 공통 스타일 */
+.ex-action-confirm-modal-btn {
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    flex-grow: 1;
+    min-width: 80px;
+}
+
+/* 취소 버튼 */
+.ex-action-confirm-modal-btn-secondary {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.ex-action-confirm-modal-btn-secondary:hover {
+    background-color: #e5e7eb;
+}
+
+/* 전체 너비 버튼 */
+.ex-action-confirm-modal-btn-full-width {
+    width: 100%;
+    flex-grow: 0; /* Override flex-grow for full width */
+}
+
+/* 수정 버튼 (Primary/Neutral color) */
+.ex-action-confirm-modal-btn-edit {
+    background-color: #0ea5e9; /* sky-500 */
+    color: white;
+}
+
+.ex-action-confirm-modal-btn-edit:hover {
+    background-color: #0284c7; /* sky-600 */
+}
+
+/* 삭제 버튼 (Danger color) */
+.ex-action-confirm-modal-btn-delete {
+    background-color: #f43f5e; /* rose-500 */
+    color: white;
+}
+
+.ex-action-confirm-modal-btn-delete:hover {
+    background-color: #e11d48; /* rose-600 */
+}
+
+/* 애니메이션 */
+@keyframes ex-action-confirm-modal-fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ex-action-confirm-modal-slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 반응형 대응 */
+@media (max-width: 480px) {
+    .ex-action-confirm-modal-content {
+        width: 280px;
+        margin: 20px;
+    }
+
+    .ex-action-confirm-modal-header,
+    .ex-action-confirm-modal-body,
+    .ex-action-confirm-modal-footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+    .ex-action-confirm-modal-footer {
+        flex-direction: column; /* Stack buttons vertically on small screens */
+    }
+    .ex-action-confirm-modal-btn {
+        width: 100%; /* Full width when stacked */
+    }
+}

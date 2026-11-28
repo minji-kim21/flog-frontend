@@ -1,0 +1,87 @@
+
+/* 하단 피드추가 버튼 */
+.ex-photo-bottom-add-btn {
+    position: fixed;
+    bottom: 5.5rem; /* BottomNavigation 위로 약간 */
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 9999;
+
+    padding: 0.75rem 1.5rem;
+    font-size: 1rem;
+    background-color: #212529;
+    color: white;
+    border: none;
+    border-radius: 999px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+
+/* 공개여부 스위치 버튼 */
+.ex-photo-private-switch:checked {
+    background-color: rgb(95, 167, 85);
+    border-color: rgb(238, 246, 237);
+}
+
+.ex-photo-private-switch::before{
+    background-color: white;
+}
+
+
+/* 포커스 시 파란 테두리 제거 */
+.ex-photo-private-switch:focus {
+    box-shadow: none;
+    outline: none;
+    border-color: rgb(95, 167, 85);
+}
+
+
+
+/* 인풋이 가로를 꽉 채우도록 */
+.ex-photo-search{
+    flex: 1 1 auto;         /* 또는 width:100% */
+    min-width: 0;           /* 넘침 방지 */
+    display: block;
+    border: none;
+    background: transparent;
+    padding: 0;             /* 필요 시 조절 */
+}
+
+                        
+.ex-photo-search,
+.ex-photo-search:focus
+.ex-photo-search:active {
+    background-color: inherit !important;
+    border: inherit !important;
+    outline: none !important;
+}
+
+.ex-photo-search-box{
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;            /* 아이콘과 인풋 간격 */
+    background-color: rgb(245, 245, 245);
+    margin: 1rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 10px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.ex-photo-search-box-wrapper{
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    background-color: white;
+}
+
+.ex-photo-photoList{
+    z-index: 90;
+}
+
+
+
+
+
+
+

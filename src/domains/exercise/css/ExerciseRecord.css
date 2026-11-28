@@ -1,0 +1,318 @@
+.ex-border-zero{
+    border: none !important;
+    padding-left: 0 !important;
+    text-align: start !important;
+}
+
+.ex-ExerciseRecord-border-zero{
+    border: none !important;
+    color: #d80000;
+    background-color: inherit;
+
+}
+
+
+/* 기본 스타일 */
+.ex-exercise-record-add-routine {
+  transition: color 0.3s ease-in-out;
+  cursor: pointer;
+  background-color: rgba(0, 166, 81, 0.09);
+  color: #00A651;
+  padding: 0.5rem 0rem;
+}
+
+/* 마우스 오버 시 스타일 */
+.ex-exercise-record-add-routine:hover {
+  background-color: rgba(0, 166, 81, 0.09);
+  color: #00A651;
+  font-weight: bold;
+  transition: color 0.3s ease-in-out;
+}
+
+/* 마우스 오버 시 아이콘 스타일 */
+.ex-exercise-record-add-routine:hover .fa-solid {
+  transform: translateX(5px); /* 아이콘을 오른쪽으로 살짝 이동 */
+  transition: transform 0.3s ease-in-out; /* 아이콘 이동 부드럽게 */
+}
+
+.ex-ExerciseRecord-setPlus,
+.ex-ExerciseRecord-setPlus:hover,
+.ex-ExerciseRecord-setPlus:focus,
+.ex-ExerciseRecord-setPlus:active{
+    border: none !important;
+    background-color: rgba(0, 166, 81, 0.09);
+    color: #00A651;
+    font-size: small;
+    padding: 0.3rem 0.5rem;
+}
+
+.ex-ExerciseRecord-deleteBox{
+    border: none !important;
+    color: #d80000;
+}
+
+
+
+
+
+
+
+
+
+.exercise-record-datepicker-wrapper {
+    display: inline-block;
+    width: 100%;
+}
+
+.date-time-display {
+    cursor: pointer;
+    display: block;
+    width: 7rem;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    transition: border-color 0.15s ease-in-out, box-shadow 0.15s ease-in-out;
+    text-align: center;
+}
+
+.date-time-display:focus,
+.date-time-display:hover {
+    color: #495057;
+    background-color: #fff;
+    border-color: #a0a0a0;
+    outline: 0;
+    box-shadow: 0 0 0 0.2rem rgba(128, 128, 128, 0.25);
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker {
+    font-family: 'Segoe UI', sans-serif !important;
+    border: none !important;
+    border-radius: 0.75rem !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1) !important;
+    background-color: #fff !important;
+    padding: 15px !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker-popper {
+    z-index: 2000 !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__header {
+    background-color: #fff !important;
+    border-bottom: none !important;
+    padding-bottom: 10px !important;
+    margin-bottom: 10px !important;
+    border-top-left-radius: 0.75rem !important;
+    border-top-right-radius: 0.75rem !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__current-month,
+.exercise-record-datepicker-wrapper .react-datepicker__navigation {
+    font-weight: 600 !important;
+    color: #333 !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__navigation--previous,
+.exercise-record-datepicker-wrapper .react-datepicker__navigation--next {
+    top: 15px !important;
+    border: none !important;
+    background-color: transparent !important;
+    cursor: pointer !important;
+    padding: 5px !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__navigation--previous:hover,
+.exercise-record-datepicker-wrapper .react-datepicker__navigation--next:hover {
+    background-color: #f0f0f0 !important;
+    border-radius: 50% !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day-name {
+    color: #666 !important;
+    font-size: 0.85rem !important;
+    margin: 0 5px !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day,
+.exercise-record-datepicker-wrapper .react-datepicker__time-list-item {
+    width: 2.4rem !important;
+    line-height: 2.4rem !important;
+    border-radius: 50% !important;
+    margin: 3px !important;
+    color: #333 !important;
+    text-align: center !important;
+    transition: background-color 0.2s, color 0.2s !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day--today {
+    background-color: #e0e0e0 !important;
+    border: 1px solid #c0c0c0 !important;
+    color: #333333 !important;
+    font-weight: bold !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day--selected,
+.exercise-record-datepicker-wrapper .react-datepicker__time-list-item--selected {
+    background-color: #808080 !important;
+    color: white !important;
+    border-radius: 50% !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day:hover:not(.react-datepicker__day--selected),
+.exercise-record-datepicker-wrapper .react-datepicker__time-list-item:hover:not(.react-datepicker__time-list-item--selected) {
+    background-color: #f0f0f0 !important;
+    color: #333 !important;
+    border-radius: 50% !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__day--outside-month {
+    color: #ccc !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__time-container {
+    border-left: 1px solid #eee !important;
+    padding-left: 15px !important;
+    margin-left: 15px !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__time .react-datepicker__time-box {
+    width: 110px !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__time-list {
+    padding-right: 0 !important;
+}
+
+.exercise-record-datepicker-wrapper .react-datepicker__time-list::-webkit-scrollbar {
+    display: none !important;
+}
+.exercise-record-datepicker-wrapper .react-datepicker__time-list {
+    -ms-overflow-style: none !important;
+    scrollbar-width: none !important;
+}
+
+
+
+
+
+
+
+
+
+
+/* 오프캔버스... */
+
+.ex-record-get-routine-btn{
+    text-align: right;
+    font-size: 0.9rem;
+}
+
+.ex-record-get-routine-text{
+    color: rgb(95, 95, 95);
+    background-color: rgba(167, 167, 167, 0.473);
+    font-size: 0.8rem;
+    padding: 0.2rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.ex-record-top-change-btn{
+    text-align: center;
+    justify-content: center;
+    margin: 0 1.5rem 1rem 1.5rem;
+    padding: 0.4rem 0;
+    background-color: rgb(245, 245, 245);
+    border-radius: 5px;
+}
+
+.ex-record-top-change-inner-btn{
+    padding: 0.1rem 2.85rem;
+    color: rgb(105, 105, 105);
+    background-color: rgb(245, 245, 245);
+    border: inherit !important;
+
+}
+
+.ex-record-top-change-inner-btn-active{
+    padding: 0.1rem 2.85rem;
+    color: rgb(95 167 85);
+    background-color: rgb(255, 255, 255);
+    border: inherit !important;
+    border-radius: 5px;
+}
+
+
+/* .ex-record-top-change-btn {
+    text-align: center;
+    justify-content: center;
+    margin: 0 1.5rem 1rem 1.5rem;
+    padding: 0.3rem;
+    background: linear-gradient(135deg, #f8fdfc, #f0faf9);
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(93, 197, 180, 0.1);
+    border: 1px solid rgba(93, 197, 180, 0.15);
+}
+
+.ex-record-top-change-inner-btn {
+    padding: 0.6rem 2.2rem;
+    color: #7a7a7a;
+    background: transparent;
+    border: none !important;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.ex-record-top-change-inner-btn:hover:not(.ex-record-top-change-inner-btn-active) {
+    color: #5dc5b4;
+    background: rgba(93, 197, 180, 0.1);
+}
+
+.ex-record-top-change-inner-btn-active {
+    padding: 0.6rem 2.2rem;
+    color: #5dc5b4;
+    background: linear-gradient(135deg, #ffffff, #feffff);
+    border: none !important;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    box-shadow: 0 3px 12px rgba(93, 197, 180, 0.25);
+    transform: translateY(-1px);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.ex-record-top-change-inner-btn-active::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(135deg, transparent, rgba(93, 197, 180, 0.05));
+    border-radius: 8px;
+    pointer-events: none;
+}
+
+
+
+
+ */

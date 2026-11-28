@@ -1,0 +1,476 @@
+.myparticipation-challenge-divide {
+    width: 100%;
+    height: 0.32rem;
+    background-color: #e4e4e4;
+    /* margin: 1rem 0; */
+}
+.myparticipation-container {
+    width: 100%;
+    margin: 0;
+    /* padding: 16px; */
+    /* background-color: #f8f9fa; */
+    /* min-height: 100vh; */
+    box-sizing: border-box;
+}
+
+.myparticipation-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.myparticipation-title {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+    color: #333;
+}
+
+.myparticipation-badge {
+    background-color: #6c5ce7;
+    color: white;
+    border-radius: 20px;
+    padding: 4px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    min-width: 24px;
+    text-align: center;
+}
+
+.myparticipation-tabs {
+    display: flex;
+    background-color: #e9ecef;
+    border-radius: 20px;
+    padding: 4px;
+    margin: 10px 4px 20px 4px;
+}
+
+.myparticipation-tab {
+    flex: 1;
+    padding: 8px 0;
+    border: none;
+    background: transparent;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    /* transition: all 0.01s ease; */
+    text-align: center;
+}
+
+.myparticipation-tab.active {
+    background-color: #333;
+    color: white;
+}
+
+.myparticipation-content {
+    padding: 0;
+}
+
+.myparticipation-empty {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.myparticipation-empty-icon {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.myparticipation-empty-text {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.5;
+    white-space: pre-line;
+    margin-bottom: 30px;
+}
+
+.myparticipation-explore-btn {
+    background-color: #f8f9fa;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px 24px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.myparticipation-explore-btn:hover {
+    background-color: #e9ecef;
+}
+
+.myparticipation-section {
+    padding: 0 16px;
+    margin-bottom: 14px;
+}
+
+.myparticipation-section-title {
+    font-size: 16px;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.myparticipation-count {
+    color: #ff6b6b;
+}
+
+.myparticipation-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.myparticipation-card {
+    background: white;
+    border-radius: 12px;
+    padding: 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.myparticipation-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.myparticipation-card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.myparticipation-card-image {
+    width: 50px;
+    height: 50px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-right: 12px;
+    background-color: #f1f3f4;
+}
+
+.myparticipation-card-info {
+    flex: 1;
+}
+
+.myparticipation-card-title {
+    font-size: 15px;
+    font-weight: bold;
+    margin: 0 0 4px 0;
+    color: #333;
+    line-height: 1.2;
+}
+
+.myparticipation-card-category {
+    font-size: 13px;
+    color: #666;
+    margin: 0 0 4px 0;
+}
+
+.myparticipation-card-time {
+    font-size: 11px;
+    color: #999;
+    margin: 0;
+}
+
+.myparticipation-card-arrow {
+    font-size: 18px;
+    color: #ccc;
+    margin-left: 8px;
+}
+
+.myparticipation-card-stats {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.myparticipation-stat {
+    text-align: center;
+    flex: 1;
+}
+
+.myparticipation-stat-value {
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.myparticipation-stat-label {
+    font-size: 11px;
+    color: #666;
+}
+
+.myparticipation-card-action {
+    text-align: center;
+}
+
+.myparticipation-auth-btn {
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+.myparticipation-auth-btn:hover {
+    background-color: #555;
+}
+
+.myparticipation-completed {
+    background-color: #f8f9fa;
+    color: #28a745;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: bold;
+    width: 100%;
+    text-align: center;
+}
+
+.myparticipation-upcoming {
+    background-color: #f8f9fa;
+    color: #666;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 13px;
+    width: 100%;
+    text-align: center;
+}
+
+.myparticipation-loading {
+    text-align: center;
+    padding: 60px 20px;
+    font-size: 16px;
+    color: #666;
+}
+
+
+.myparticipation-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1500;
+    padding: 16px;
+    box-sizing: border-box;
+}
+
+.myparticipation-modal {
+    background: white;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 360px;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.myparticipation-modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.myparticipation-modal-header h3 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}
+
+.myparticipation-modal-close {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    color: #666;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    transition: background-color 0.2s ease;
+}
+
+.myparticipation-modal-close:hover {
+    background-color: #f0f0f0;
+}
+
+.myparticipation-modal-content {
+    padding: 20px;
+}
+
+.myparticipation-modal-content h4 {
+    margin: 0 0 16px 0;
+    font-size: 16px;
+    color: #333;
+}
+
+.myparticipation-image-upload {
+    margin-bottom: 16px;
+}
+
+.myparticipation-image-upload input[type="file"] {
+    display: none;
+}
+
+.myparticipation-upload-btn {
+    display: block;
+    width: 100%;
+    min-height: 140px;
+    border: 2px dashed #ddd;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.myparticipation-upload-btn:hover {
+    background-color: #f8f9fa;
+    border-color: #6c5ce7;
+}
+
+.myparticipation-upload-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 140px;
+    color: #666;
+    font-size: 14px;
+}
+
+.myparticipation-upload-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.myparticipation-image-preview {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.myparticipation-content-input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+    resize: vertical;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+.myparticipation-content-input:focus {
+    outline: none;
+    border-color: #6c5ce7;
+}
+
+.myparticipation-modal-actions {
+    display: flex;
+    gap: 12px;
+}
+
+.myparticipation-cancel-btn,
+.myparticipation-submit-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.myparticipation-cancel-btn {
+    background-color: #f8f9fa;
+    color: #666;
+}
+
+.myparticipation-cancel-btn:hover {
+    background-color: #e9ecef;
+}
+
+.myparticipation-submit-btn {
+    background-color: #6c5ce7;
+    color: white;
+}
+
+.myparticipation-submit-btn:hover {
+    background-color: #5a4fcf;
+}
+
+.myparticipation-submit-btn:disabled,
+.myparticipation-cancel-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+body.desktop-view .myparticipation-container {
+    max-width: 425px;
+    margin: 0 auto;
+}
+
+
+@media (max-width: 375px) {
+    .myparticipation-container {
+        padding: 12px;
+    }
+    
+    .myparticipation-card {
+        padding: 12px;
+    }
+    
+    .myparticipation-card-image {
+        width: 44px;
+        height: 44px;
+        margin-right: 10px;
+    }
+    
+    .myparticipation-card-title {
+        font-size: 14px;
+    }
+    
+    .myparticipation-card-category {
+        font-size: 12px;
+    }
+    
+    .myparticipation-card-time {
+        font-size: 10px;
+    }
+    
+    .myparticipation-modal {
+        margin: 8px;
+        max-width: calc(100% - 16px);
+    }
+    
+    .myparticipation-modal-content {
+        padding: 16px;
+    }
+}

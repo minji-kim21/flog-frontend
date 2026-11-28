@@ -1,0 +1,462 @@
+/* ChallengePopular.css */
+
+/* 컨테이너 */
+.challenge-popular-container {
+  max-width: 425px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 0 0.6rem;
+  box-sizing: border-box;
+}
+
+/* Bootstrap row/col 여백 제어 */
+.challenge-popular-container .row {
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+.challenge-popular-container .col {
+  padding-left: 0.5rem !important;
+  padding-right: 0.5rem !important;
+}
+
+/* 카드 컨테이너 - 드래그/클릭 구분 처리 */
+.challenge-popular-card-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  overflow-y: visible; /* 👈 hidden을 visible로 변경 */
+  padding: 0rem 0.5rem 0.5rem; 
+  margin: 0 -0.5rem;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  position: relative;
+}
+/* .challenge-popular-card-container {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 0rem 0.5rem;
+  margin: 0 -0.5rem;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  position: relative;
+} */
+
+.challenge-popular-card-container::-webkit-scrollbar {
+  display: none;
+}
+
+/* 드래그 스크롤 전용 스타일 */
+.challenge-popular-drag-scroll {
+  cursor: grab !important;
+  user-select: none;
+}
+
+.challenge-popular-drag-scroll:active {
+  cursor: grabbing !important;
+}
+
+/* 개별 카드 */
+.challenge-popular-card {
+  min-width: 240px;
+  max-width: 260px;
+  width: 100%;
+  background-color: #fff;
+  border-radius: 12px;
+  /* box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06); */
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.164);
+  overflow: hidden;
+  flex-shrink: 0;
+  font-family: 'Pretendard', sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* 일반 호버 효과 */
+.challenge-popular-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* 드래그 중일 때 호버 비활성화 */
+.challenge-popular-card.dragging {
+  pointer-events: none !important;
+  cursor: grabbing !important;
+}
+
+.challenge-popular-card.dragging:hover {
+  transform: none !important;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06) !important;
+}
+
+/* 드래그 컨테이너가 활성화된 상태에서 카드 */
+.challenge-popular-drag-scroll:active .challenge-popular-card {
+  pointer-events: none;
+  cursor: grabbing;
+}
+
+/* 카드 이미지 */
+
+/* 카드 내용 */
+.challenge-popular-card-content {
+  padding: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  position: relative;
+  background-color: #fff;
+}
+
+/* 배지 영역 */
+.challenge-popular-card-badges {
+  display: flex;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  align-items: flex-start;
+}
+
+.challenge-popular-badge {
+  font-size: 0.7rem;
+  padding: 0.2rem 0.5rem;
+  border-radius: 4px;
+  font-weight: bold;
+  color: white;
+  white-space: nowrap;
+  min-width: 32px;
+  text-align: center;
+  display: inline-block;
+  line-height: 1.2;
+}
+.challenge-popular-badge.sale {
+  background-color: #ff4d4f;
+}
+
+.challenge-popular-badge.hot {
+  background-color: #555;
+}
+
+/* 제목 */
+.challenge-popular-card-title {
+  font-size: 0.95rem;
+  font-weight: bold;
+  line-height: 1.2;
+  padding: 0.2rem 0;
+  margin-left: 0.4rem;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: #454546;
+}
+
+/* 서브제목 */
+.challenge-popular-card-subtitle {
+  font-size: 0.8rem;
+  color: #777;
+  line-height: 1.2;
+}
+
+/* 가격 */
+.challenge-popular-card-price {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: 0.4rem;
+  align-items: center;
+  flex-wrap: wrap;
+  /* color: #999; */
+}
+
+.challenge-popular-card-price .discount {
+  font-size: 0.8rem;
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.challenge-popular-card-price .final {
+  font-size: 0.88rem;
+  color: #777676;
+  font-weight: bold;
+}
+
+/* 태그 */
+.challenge-popular-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  /* gap: 0.1rem; */
+}
+
+.challenge-popular-card-tags .tag {
+  background-color: #e1e4e8;
+  color: #59595a;
+  font-size: 0.7rem;
+  font-weight: bold;
+  padding: 0.15rem 0.5rem;
+  margin-left:0.4rem;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+/* 섹션 제목 */
+.challenge-popular-section-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  /* margin: 0.4rem 0 0.4rem 0; */
+  color: #4d4c4c;
+}
+
+/* 반응형 */
+@media (max-width: 375px) {
+  .challenge-popular-container {
+    padding: 9  0.5rem;
+  }
+  
+  .challenge-popular-card {
+    min-width: 260px;
+  }
+}
+
+@media (min-width: 400px) {
+  .challenge-popular-card {
+    min-width: 280px;
+  }
+}
+
+/* 모바일에서 드래그 대신 스냅 스크롤 */
+@media (hover: none) and (pointer: coarse) {
+  .challenge-popular-card-container {
+    -webkit-overflow-scrolling: touch;
+    scroll-snap-type: x mandatory;
+  }
+  
+  .challenge-popular-card {
+    scroll-snap-align: start;
+    pointer-events: auto !important;
+  }
+  
+  .challenge-popular-drag-scroll {
+    cursor: default !important;
+  }
+}
+
+/* PC에서 드래그 힌트 */
+/* @media (hover: hover) and (pointer: fine) {
+  .challenge-popular-card-container::after {
+    content: '← 드래그하여 더 보기 →';
+    position: absolute;
+    bottom: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.7rem;
+    color: #999;
+    white-space: nowrap;
+    pointer-events: none;
+    opacity: 0.7;
+  }
+  
+  .challenge-popular-card-container:hover::after {
+    opacity: 1;
+  }
+} */
+
+/* 좋아요 0813 */
+
+/* 이미지 래퍼 - 상대 위치 설정 */
+.challenge-popular-card-image-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+/* 기존 이미지 스타일은 그대로 유지 */
+.challenge-popular-card-image {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+/* 하트 컨테이너 - 이미지 상단 우상단에 절대 위치 */
+.challenge-heart-container {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(4px);
+  transition: all 0.2s ease;
+}
+
+.challenge-heart-container:hover {
+  background-color: rgba(255, 255, 255, 1);
+  transform: scale(1.05);
+}
+
+/* 하트 아이콘 기본 스타일 */
+.challenge-heart {
+  font-size: 16px;
+  color: #666;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  line-height: 1;
+}
+
+/* 빈 하트 (좋아요 안한 상태) */
+.challenge-heart.bi-heart:hover {
+  color: #ff4d4f;
+  transform: scale(1.1);
+}
+
+/* 채워진 하트 (좋아요 한 상태) */
+.challenge-heart.bi-heart-fill {
+  color: #ff4d4f;
+}
+
+.challenge-heart.bi-heart-fill:hover {
+  transform: scale(1.1);
+}
+
+/* 드래그 중일 때 하트 클릭 비활성화 */
+.challenge-popular-card.dragging .challenge-heart-container {
+  pointer-events: none;
+}
+
+.challenge-popular-card.dragging .challenge-heart {
+  cursor: grabbing;
+}
+
+/* 드래그 스크롤 전용 스타일에서 하트도 비활성화 */
+.challenge-popular-drag-scroll:active .challenge-heart-container {
+  pointer-events: none;
+}
+
+/* 모바일에서의 하트 스타일 조정 */
+@media (max-width: 375px) {
+  .challenge-heart-container {
+    width: 28px;
+    height: 28px;
+    top: 6px;
+    right: 6px;
+  }
+  
+  .challenge-heart {
+    font-size: 14px;
+  }
+}
+
+/* 터치 디바이스에서 하트 터치 영역 확장 */
+@media (hover: none) and (pointer: coarse) {
+  .challenge-heart-container {
+    width: 36px;
+    height: 36px;
+  }
+  
+  .challenge-heart {
+    font-size: 18px;
+  }
+}
+
+/* 카드 본문 안에 프로필+닉네임 나란히 */
+.challenge-creator-inline {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem; /* 이미지와 닉네임 간격 */
+  font-size: 0.85rem;
+  color: #555;
+}
+
+.challenge-creator-inline .creator-avatar {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 1px solid #ddd;
+}
+
+.challenge-creator-inline .creator-name {
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 시작 라벨: 링크 느낌 제거 + 톤 다운(텍스트) */
+.challenge-start-label {
+  display: inline-block;
+  margin-top: 0.25rem;
+  margin-left: 0.4rem; 
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #2563eb;          /* 브랜드 블루 정도 */
+}
+
+/* 이미지 위 참여 배지 */
+.participants-badge {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  z-index: 9;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.55rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fff;
+  background: rgba(0,0,0,0.55);
+  border-radius: 999px;
+  line-height: 1;
+  backdrop-filter: saturate(120%);
+}
+.participants-badge .bi { font-size: 0.9em; }
+
+/* 카드 본문: 전체 간격 약간 늘리고 좌측 라인 통일 */
+.challenge-popular-card-content {
+  padding: 0.75rem 0.75rem 0.8rem;
+  display: flex; flex-direction: column;
+  gap: 0.25rem; /* 너무 붙어 보이는 문제 완화 */
+}
+/* 한 줄 정렬 */
+.price-row {
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+  margin-top: .25rem;
+  /* 좌우 라인 정렬 유지 */
+}
+
+/* 가격 톤 */
+.challenge-popular-card-price .final,
+.price-row .final {
+  font-size: .95rem;
+  margin-left: 0.4rem;
+  font-weight: 700;
+  color: #3f3f3f;
+}
+
+/* 시작 라벨을 작은 뱃지로 */
+.start-chip {
+  margin-left: auto;          /* 오른쪽 끝으로 밀기 */
+  font-size: .75rem;
+  font-weight: 700;
+  color: #1e40af;
+  background: #e8f0ff;
+  padding: .18rem .5rem;
+  border-radius: 1px;
+  line-height: 1;
+  white-space: nowrap;
+}

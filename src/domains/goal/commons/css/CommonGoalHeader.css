@@ -1,0 +1,66 @@
+.common-goal-detailPhoto-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 13px 0;
+  position: relative;
+}
+
+.common-goal-detailPhoto-back-btn {
+  position: absolute;
+  left: 0;
+  background: none;
+  border: none;
+  font-size: 1.2em;
+  /* color: #333333; */
+  color: #696969;
+  cursor: pointer;
+  padding: 5px;
+}
+.common-goal-detailPhoto-wrapper {
+  padding: 0 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+.common-goal-offcanvas-title{
+    /* font-size: 0.8rem; */
+    /* font-weight: bold; */
+    /* color: #484848; */
+    color: #696969;
+}
+/* Modal Backdrop */
+.cglh-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(17, 17, 17, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1060; /* Bootstrap modal보다 조금 낮추거나 높여서 충돌 없게 조정 가능 */
+}
+
+/* Modal Card */
+.cglh-modal {
+  width: min(92vw, 420px);
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.18);
+  overflow: hidden;
+}
+
+.cglh-modal-header,
+.cglh-modal-footer {
+  padding: 0.9rem 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.cglh-modal-body {
+  padding: 1rem;
+  color: #333;
+}
+
+.cglh-modal-footer {
+  gap: 0.5rem;
+  justify-content: flex-end;
+}

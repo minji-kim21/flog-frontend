@@ -1,0 +1,288 @@
+.sch-calendar-week-view {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: #333;
+  background: white;
+  border-radius: 0;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  position: relative;
+  margin: 0;
+}
+
+.sch-calendar-week-view__header {
+  display: grid;
+  grid-template-columns: 56px repeat(7, 1fr);
+  background: white;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.1);
+  box-sizing: border-box;
+}
+
+.sch-calendar-week-view__time-header {
+  padding: 12px 4px;
+  text-align: center;
+  font-weight: 700;
+  color: #7ed321;
+  border-right: 2px solid rgba(126, 211, 33, 0.1);
+  box-sizing: border-box;
+  width: 56px;
+  font-size: 14px;
+  letter-spacing: 0.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sch-calendar-week-view__day-header {
+  padding: 12px 4.5px;
+  text-align: center;
+  border-right: 2px solid rgba(40, 167, 69, 0.1);
+  background: transparent;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.sch-calendar-week-view__day-header:last-child {
+  border-right: none;
+}
+
+.sch-calendar-week-view__day-header:hover {
+  background: rgba(40, 167, 69, 0.08);
+}
+
+.sch-calendar-week-view__day-name {
+  font-size: 12px;
+  color: #6c757d;
+  margin-bottom: 6px;
+  display: block;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.sch-calendar-week-view__day-date {
+  font-size: 18px;
+  font-weight: 700;
+  color: #333;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  transition: all 0.15s ease;
+}
+
+.sch-calendar-week-view__day-header--today {
+  background: linear-gradient(135deg, #7ed321 0%, #8bc34a 100%);
+  border-radius: 12px;
+  margin: 8px 4px;
+  transform: scale(1.02);
+  box-shadow: 0 8px 24px rgba(126, 211, 33, 0.25);
+}
+
+.sch-calendar-week-view__day-header--today .sch-calendar-week-view__day-name {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.sch-calendar-week-view__day-header--today .sch-calendar-week-view__day-date {
+  color: white;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+}
+
+.sch-calendar-week-view__day-header--sunday .sch-calendar-week-view__day-name {
+  color: #dc3545;
+  font-weight: 700;
+}
+
+.sch-calendar-week-view__day-header--sunday .sch-calendar-week-view__day-date {
+  color: #dc3545;
+  font-weight: 700;
+}
+
+.sch-calendar-week-view__day-header--saturday .sch-calendar-week-view__day-name {
+  color: #007bff;
+  font-weight: 700;
+}
+
+.sch-calendar-week-view__day-header--saturday .sch-calendar-week-view__day-date {
+  color: #007bff;
+  font-weight: 700;
+}
+
+.sch-calendar-week-view__content {
+  height: calc(100vh - 280px);
+  overflow-y: auto;
+  border: none;
+  scrollbar-gutter: stable;
+  background: #fafbfc;
+  scrollbar-width: none; /* For Firefox */
+}
+
+.sch-calendar-week-view__content::-webkit-scrollbar {
+  display: none; /* For Chrome, Safari, and Opera */
+}
+
+.sch-calendar-week-view__content::-webkit-scrollbar-track {
+  display: none;
+}
+
+.sch-calendar-week-view__content::-webkit-scrollbar-thumb {
+  display: none;
+}
+
+.sch-calendar-week-view__content::-webkit-scrollbar-thumb:hover {
+  display: none;
+}
+
+.sch-calendar-week-view__time-slot-row {
+  display: grid;
+  grid-template-columns: 56px repeat(7, 1fr);
+  border-bottom: 1px solid rgba(40, 167, 69, 0.08);
+  min-height: 40px;
+  transition: all 0.15s ease;
+}
+
+.sch-calendar-week-view__time-slot-row:hover {
+  background: rgba(40, 167, 69, 0.02);
+}
+
+.sch-calendar-week-view__time-slot {
+  padding: 8px 4px;
+  border-right: 1px solid rgba(40, 167, 69, 0.08);
+  background: #f8fff9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  color: #7ed321;
+  box-sizing: border-box;
+  width: 56px;
+  font-weight: 600;
+}
+
+.sch-calendar-week-view__day-slot {
+  border-right: 1px solid rgba(40, 167, 69, 0.08);
+  cursor: pointer;
+  box-sizing: border-box;
+  padding: 6px;
+  margin: 2px;
+  min-height: 40px;
+  position: relative;
+}
+
+.sch-calendar-week-view__day-slot:last-child {
+  border-right: none;
+}
+
+.sch-calendar-week-view__day-slot:hover {
+  background: linear-gradient(135deg, rgba(40, 167, 69, 0.05) 0%, rgba(32, 201, 151, 0.05) 100%);
+  border-radius: 8px;
+  margin: 2px;
+  transform: scale(1.01);
+}
+
+.sch-calendar-week-view__event {
+  position: absolute;
+  left: 4px;
+  right: 4px;
+  background: linear-gradient(135deg, #7ed321 0%, #8bc34a 100%);
+  color: white;
+  padding: 6px 10px;
+  border-radius: 12px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  z-index: 5;
+  box-shadow: 0 4px 12px rgba(40, 167, 69, 0.25);
+  transition: all 0.3s ease;
+}
+
+.sch-calendar-week-view__event:hover {
+  background: linear-gradient(135deg, #218838 0%, #1ea085 100%);
+  z-index: 10;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(40, 167, 69, 0.35);
+}
+
+.sch-calendar-week-view__current-time-indicator {
+  position: absolute;
+  left: 56px;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, #dc3545, #fd7e14);
+  z-index: 15;
+  pointer-events: none;
+  border-radius: 2px;
+  box-shadow: 0 2px 8px rgba(220, 53, 69, 0.3);
+}
+
+.sch-calendar-week-view__current-time-indicator::before {
+  content: '';
+  position: absolute;
+  left: -6px;
+  top: -4px;
+  width: 12px;
+  height: 12px;
+  background: #dc3545;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px rgba(220, 53, 69, 0.4);
+  border: 2px solid white;
+}
+
+@media (max-width: 768px) {
+  .sch-calendar-week-view {
+    margin: 15px;
+    border-radius: 12px;
+  }
+  
+  .sch-calendar-week-view__header {
+    grid-template-columns: 42px repeat(7, 1fr);
+    padding-right: 12px;
+  }
+  
+  .sch-calendar-week-view__time-header {
+    width: 42px;
+    padding: 15px 4px;
+    font-size: 11px;
+  }
+  
+  .sch-calendar-week-view__day-header {
+    padding: 15px 4.5px;
+  }
+  
+  .sch-calendar-week-view__day-name {
+    font-size: 10px;
+  }
+  
+  .sch-calendar-week-view__day-date {
+    font-size: 14px;
+    width: 28px;
+    height: 28px;
+  }
+  
+  .sch-calendar-week-view__time-slot-row {
+    grid-template-columns: 42px repeat(7, 1fr);
+    min-height: 50px;
+  }
+  
+  .sch-calendar-week-view__time-slot {
+    width: 42px;
+    padding: 8px 4px;
+    font-size: 10px;
+  }
+  
+  .sch-calendar-week-view__event {
+    font-size: 10px;
+    padding: 4px 6px;
+  }
+}

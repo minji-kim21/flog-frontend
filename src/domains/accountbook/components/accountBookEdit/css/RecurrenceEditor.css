@@ -1,0 +1,10 @@
+.recurrence-editor-trigger {
+  cursor: pointer;
+  padding: 8px 0; /* 클릭 영역 확보 */
+}
+
+.recurrence-editor-trigger .recurrence-name {
+  color: rgb(105, 105, 105);
+  font-weight: normal;
+  font-size: 1rem;
+}

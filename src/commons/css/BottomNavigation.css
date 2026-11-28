@@ -1,0 +1,10 @@
+/* App.css 또는 global CSS 파일에 추가 */
+.bottom-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.bottom-link:hover {
+  color: inherit;
+  text-decoration: none;
+}

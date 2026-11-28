@@ -1,0 +1,52 @@
+.sch-scheduler-home__content {
+  position: relative;
+  padding: 0;
+  margin-bottom: 80px;
+}
+
+.sch-scheduler-home__calendar-container {
+  max-width: 100%;
+  margin: 0;
+  background: white;
+  border-radius: 0;
+  box-shadow: none;
+  overflow: hidden;
+  backdrop-filter: blur(10px);
+  border: none;
+}
+
+.sch-scheduler-home__loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px;
+  color: #6c757d;
+  font-size: 16px;
+  font-weight: 500;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  border-radius: 16px;
+  margin: 0;
+}
+
+@media (max-width: 380px) {
+  .sch-scheduler-home__content {
+    padding: 15px 0;
+    position: relative;
+  }
+  
+  .sch-scheduler-home__calendar-container {
+    border-radius: 16px;
+    margin: 0 15px;
+    padding-bottom: 80px; /* Add space for FAB */
+  }
+  
+  .container .row.py-2 {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+  }
+  
+  .sch-scheduler-home__loading {
+    padding: 40px 20px;
+    margin: 10px;
+  }
+}

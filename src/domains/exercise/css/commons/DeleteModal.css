@@ -1,0 +1,128 @@
+/* 모달 백드롭 - 전체 화면 덮는 반투명 배경 */
+.ex-delete-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: ex-delete-modal-fadeIn 0.2s ease-out;
+}
+
+/* 모달 콘텐츠 - 작은 크기로 중앙 배치 */
+.ex-delete-modal-content {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    max-width: 90vw;
+    animation: ex-delete-modal-slideIn 0.3s ease-out;
+    overflow: hidden;
+}
+
+/* 모달 헤더 */
+.ex-delete-modal-header {
+    padding: 20px 24px 16px 24px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.ex-delete-modal-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+    text-align: center;
+}
+
+/* 모달 본문 */
+.ex-delete-modal-body {
+    padding: 20px 24px;
+    text-align: center;
+}
+
+.ex-delete-modal-body p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* 모달 푸터 */
+.ex-delete-modal-footer {
+    padding: 16px 24px 24px 24px;
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+}
+
+/* 버튼 공통 스타일 */
+.ex-delete-modal-btn {
+    padding: 8px 20px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    min-width: 80px;
+}
+
+/* 취소 버튼 */
+.ex-delete-modal-btn-secondary {
+    background-color: #f3f4f6;
+    color: #374151;
+}
+
+.ex-delete-modal-btn-secondary:hover {
+    background-color: #e5e7eb;
+}
+
+/* 삭제 버튼 */
+.ex-delete-modal-btn-danger {
+    background-color: #ef4444; /* red-500 */
+    color: white;
+}
+
+.ex-delete-modal-btn-danger:hover {
+    background-color: #dc2626; /* red-600 */
+}
+
+/* 애니메이션 */
+@keyframes ex-delete-modal-fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes ex-delete-modal-slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* 반응형 대응 */
+@media (max-width: 480px) {
+    .ex-delete-modal-content {
+        width: 280px;
+        margin: 20px;
+    }
+    
+    .ex-delete-modal-header,
+    .ex-delete-modal-body,
+    .ex-delete-modal-footer {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}

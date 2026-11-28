@@ -1,0 +1,375 @@
+/* 모달 오버레이 */
+.ex-userInfoModal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+}
+
+/* 모달 컨텐츠 */
+.ex-userInfoModal-content {
+    background: white;
+    border-radius: 12px;
+    max-width: 400px;
+    width: 90%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* 모달 헤더 */
+.ex-userInfoModal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+}
+
+.ex-userInfoModal-title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.ex-userInfoModal-close {
+    background: none;
+    border: none;
+    font-size: 1.2rem;
+    cursor: pointer;
+    color: #666;
+    padding: 0.25rem;
+}
+
+.ex-userInfoModal-close:hover {
+    color: #333;
+}
+
+/* 모달 바디 */
+.ex-userInfoModal-body {
+    padding: 1.5rem;
+}
+
+/* 로딩 */
+.ex-userInfoModal-loading {
+    text-align: center;
+    padding: 2rem;
+}
+
+.ex-userInfoModal-loading i {
+    font-size: 2rem;
+    color: #666;
+    margin-bottom: 1rem;
+}
+
+/* 사용자 프로필 섹션 */
+.ex-userInfoModal-profile-section {
+    text-align: center;
+}
+
+.ex-userInfoModal-profile-image {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+}
+
+.ex-userInfoModal-profile-icon {
+    font-size: 80px;
+    color: #ddd;
+    margin-bottom: 1rem;
+}
+
+.ex-userInfoModal-nickname {
+    margin: 0.5rem 0;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.ex-userInfoModal-bio {
+    color: #666;
+    margin: 0.5rem 0;
+    line-height: 1.4;
+}
+
+/* 통계 섹션 */
+.ex-userInfoModal-stats-section {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.ex-userInfoModal-stat-item {
+    text-align: center;
+}
+
+.ex-userInfoModal-stat-number {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.ex-userInfoModal-stat-label {
+    display: block;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 0.25rem;
+}
+
+/* 루틴 정보 섹션 */
+.ex-userInfoModal-routine-section {
+    margin-bottom: 1.5rem;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.ex-userInfoModal-routine-header {
+    background-color: #f8f9fa;
+    padding: 0.75rem 1rem;
+    border-bottom: 1px solid #e9ecef;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.ex-userInfoModal-routine-icon {
+    color: #00A651;
+    font-size: 1.1rem;
+}
+
+.ex-userInfoModal-routine-title {
+    font-weight: 600;
+    color: #333;
+    font-size: 1rem;
+}
+
+.ex-userInfoModal-routine-list {
+    padding: 1rem;
+}
+
+.ex-userInfoModal-routine-item {
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid #f1f3f4;
+}
+
+.ex-userInfoModal-routine-item:last-child {
+    border-bottom: none;
+}
+
+.ex-userInfoModal-routine-item-icon {
+    color: #6c757d;
+    font-size: 0.9rem;
+    width: 16px;
+    text-align: center;
+}
+
+.ex-userInfoModal-routine-name {
+    color: #333;
+    font-size: 0.95rem;
+    font-weight: 500;
+}
+
+.ex-userInfoModal-routine-empty {
+    text-align: center;
+    padding: 1.5rem;
+    color: #6c757d;
+}
+
+.ex-userInfoModal-empty-icon {
+    font-size: 2rem;
+    color: #dee2e6;
+    margin-bottom: 0.5rem;
+}
+
+.ex-userInfoModal-empty-text {
+    margin: 0;
+    font-size: 0.9rem;
+    color: #6c757d;
+}
+
+/* 모달 액션 */
+.ex-userInfoModal-actions {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+/* 에러 */
+.ex-userInfoModal-error {
+    text-align: center;
+    padding: 2rem;
+    color: #666;
+}
+
+/* 클릭 가능한 사용자 영역 */
+.user-clickable {
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 8px;
+    padding: 0.5rem;
+}
+
+.user-clickable:hover {
+    background-color: #f8f9fa;
+}
+
+.ex-userInfoModal-routine-count{
+    background-color: #64d6c33b;
+    color: #5dc5b4;
+    font-weight: 600;
+    font-size: 0.75rem;
+    border-radius: 12px;
+    padding: 0.1rem 0.5rem;
+}
+
+.ex-userInfoModal-exercise-index {
+    /* background-color: #ddda3e49; */
+    /* color: #a3a109ea; */
+    color: #1976d2;
+    font-size: 0.8rem;
+    font-weight: 600;
+    width: 1rem;
+    height: 1rem;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 0.1rem;
+    /* margin-right: 0.5rem; */
+    /* 넘치더라도 줄어들지 않게 */
+    flex-shrink: 0; 
+}
+
+
+/* 기존 CSS에 추가할 스타일들 */
+
+.ex-userInfoModal-routine-header-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.ex-userInfoModal-routine-exercises {
+    margin-left: 1.5rem;
+}
+
+.ex-userInfoModal-exercise-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.ex-userInfoModal-exercise-name {
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 500;
+    flex: 1;
+}
+
+.ex-userInfoModal-exercise-badge {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.ex-userInfoModal-exercise-more-btn {
+    color: #6c757d;
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-top: 0.3rem;
+    padding: 0.2rem 0;
+    transition: color 0.2s;
+}
+
+.ex-userInfoModal-exercise-more-btn:hover {
+    color: #495057;
+    text-decoration: underline;
+}
+
+/* 기존 CSS에 추가할 스타일들 */
+
+.ex-userInfoModal-routine-header-info {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.ex-userInfoModal-routine-exercises {
+    margin-left: 1.5rem;
+}
+
+.ex-userInfoModal-exercise-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 0.4rem;
+}
+
+.ex-userInfoModal-exercise-name {
+    color: #333;
+    font-size: 0.9rem;
+    font-weight: 500;
+    flex: 1;
+}
+
+.ex-userInfoModal-exercise-badge {
+    background-color: #e3f2fd;
+    color: #1976d2;
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 12px;
+    white-space: nowrap;
+}
+
+.ex-userInfoModal-exercise-more-btn {
+    color: #6c757d;
+    font-size: 0.8rem;
+    cursor: pointer;
+    margin-top: 0.3rem;
+    padding: 0.2rem 0;
+    transition: color 0.2s;
+}
+
+.ex-userInfoModal-exercise-more-btn:hover {
+    color: #495057;
+    text-decoration: underline;
+}
+
+.ex-userInfoModal-routine-show-all-btn {
+    color: #007bff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: center;
+    padding: 0.8rem;
+    /* margin-top: 0.5rem; */
+    /* border-top: 1px solid #f1f3f4; */
+    background-color: #e3f2fd;
+    transition: color 0.2s;
+}
+
+.ex-userInfoModal-routine-show-all-btn:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}

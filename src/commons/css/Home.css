@@ -1,0 +1,45 @@
+/* 기존 CSS 유지 */
+.home-banner-carousel{
+    min-width: 375px !important;
+    max-width: 425px !important;
+}
+
+.home-myInfo-Title{
+    /* font-weight: 600; */
+    font-size: 0.8rem;
+}
+
+.home-myInfo-color{
+    color:  rgb(95 167 85);
+}
+/* 0813 수정 */
+/* .home-myInfo-fs-sm{
+    font-size: 0.8rem;
+    color: rgb(158, 158, 158);
+} */
+.home-myInfo-fs-sm{
+    font-size: 0.72rem;
+    color: rgb(158, 158, 158);
+}
+/* .home-myInfo-setting-btn{
+    color: white;
+    border: 0;
+    border-radius: 10px;
+    padding: 0.2rem 0.4rem;
+    margin-right: 0.14rem;
+    cursor: pointer;
+} */
+
+/* 0813 수정 */
+.home-myInfo-setting-btn{
+    color: white;
+    border: 0;
+    /* 배경 그라데이션 */
+    /* background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);  */
+    /* background: linear-gradient(135deg, #a8e6cf 0%, #dcedc1 100%); */
+    border-radius: 10px;
+    padding: 0.2rem 0rem;
+    padding-right: 0.78rem;
+    cursor: pointer;
+}
+

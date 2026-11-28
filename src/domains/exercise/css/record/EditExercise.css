@@ -1,0 +1,404 @@
+/* =========================
+   AddExercise 페이지 스타일
+   ========================= */
+
+/* 페이지 헤더 */
+.ex-edit-exercise-header {
+    background: #fff;
+    border-bottom: 1px solid #e9ecef;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.ex-edit-exercise-nav-btn {
+    background: none;
+    border: none;
+    color: #495057;
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0.5rem 0;
+    display: flex;
+    align-items: center;
+    transition: color 0.2s ease;
+}
+
+.ex-edit-exercise-nav-btn:hover {
+    color: #212529;
+}
+
+.ex-edit-exercise-readonly {
+    background-color: #f8f9fa !important;
+    color: #6c757d !important;
+    cursor: not-allowed !important;
+}
+
+.ex-edit-exercise-close-btn {
+    background: none;
+    border: none;
+    color: #6c757d;
+    font-size: 1.2rem;
+    padding: 0.5rem;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.ex-edit-exercise-close-btn:hover {
+    background: #f8f9fa;
+    color: #495057;
+}
+
+/* 콘텐츠 영역 */
+.ex-edit-exercise-content {
+    padding-top: 1rem;
+    padding-bottom: 100px; /* 하단 고정 버튼을 위한 여백 */
+}
+
+/* 섹션 공통 스타일 */
+.ex-edit-exercise-section {
+    margin-bottom: 2rem;
+}
+
+.ex-edit-exercise-section-header {
+    margin-bottom: 1rem;
+}
+
+.ex-edit-exercise-section-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.ex-edit-exercise-section-title i {
+    color: #6c757d;
+    width: 18px;
+}
+
+/* 루틴 불러오기 카드 */
+.ex-edit-exercise-routine-card {
+    background: #fff;
+    border: 2px dashed #80D028;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.2s ease;
+}
+
+.ex-edit-exercise-routine-card:hover {
+    border-color: #99D952;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.ex-edit-exercise-routine-btn {
+    background: none;
+    border: none;
+    padding: 1.25rem;
+    text-align: left;
+    transition: background-color 0.2s ease;
+}
+
+.ex-edit-exercise-routine-btn:hover {
+    background: #f8f9fa;
+}
+
+.ex-edit-exercise-routine-title {
+    font-weight: 600;
+    color: #495057;
+    font-size: 1rem;
+    margin-bottom: 0.25rem;
+}
+
+.ex-edit-exercise-routine-subtitle {
+    font-size: 0.875rem;
+    color: #6c757d;
+    margin-bottom: 0;
+}
+
+/* 운동 기록 컨테이너 */
+.ex-edit-exercise-exercises-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.ex-edit-exercise-item-wrapper {
+    position: relative;
+}
+
+/* 운동 추가 버튼 */
+.ex-edit-exercise-add-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 0.5rem;
+}
+
+.ex-edit-exercise-add-btn {
+    background: #f8f9fa;
+    border: 2px dashed #dee2e6;
+    color: #6c757d;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-weight: 500;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.ex-edit-exercise-add-btn:hover {
+    background: #e9ecef;
+    border-color: #adb5bd;
+    color: #495057;
+}
+
+/* 하단 고정 기록 저장 버튼 */
+.ex-edit-exercise-bottom-fixed {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 385px;
+    padding: 16px 20px;
+    background: #fff;
+    z-index: 1000;
+}
+
+.ex-edit-exercise-submit-btn {
+    width: 100%;
+    height: 50px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    font-size: 1rem;
+    background: #80D028;
+    border: none;
+    color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(153, 217, 82, 0.63);
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-edit-exercise-submit-btn:hover {
+    background: #79c527;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(52, 58, 64, 0.2);
+}
+
+/* =========================
+   OffcanvasExerciseInputGroup 스타일
+   ========================= */
+
+/* 운동 입력 카드 */
+.ex-exercise-input-card {
+    background: #fff;
+    border: 1px solid #e9ecef;
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: all 0.2s ease;
+}
+
+.ex-exercise-input-card:hover {
+    border-color: #dee2e6;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* 카드 헤더 */
+.ex-exercise-input-header {
+    display: flex;
+    justify-content: between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+.ex-exercise-input-title-section {
+    flex: 1;
+}
+
+.ex-exercise-input-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.ex-exercise-input-title i {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.ex-exercise-input-delete-btn {
+    background: #fff;
+    border: 1px solid #dc3545;
+    color: #dc3545;
+    padding: 0.5rem;
+    border-radius: 8px;
+    width: 36px;
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+}
+
+.ex-exercise-input-delete-btn:hover {
+    background: #dc3545;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* 운동 정보 입력 */
+.ex-exercise-input-info {
+    margin-bottom: 1.5rem;
+}
+
+.ex-exercise-input-group {
+    margin-bottom: 1rem;
+}
+
+.ex-exercise-input-group:last-child {
+    margin-bottom: 0;
+}
+
+.ex-exercise-input-label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #495057;
+    font-size: 0.9rem;
+}
+
+.ex-exercise-input-field {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    background: #fff;
+}
+
+.ex-exercise-input-field:focus {
+    outline: none;
+    border-color: #80bdff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+.ex-exercise-input-field::placeholder {
+    color: #adb5bd;
+}
+
+/* 세트 섹션 */
+.ex-exercise-edit-sets-section {
+    border-top: 1px solid #f1f3f4;
+    padding-top: 1.5rem;
+}
+
+.ex-exercise-edit-sets-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1rem;
+}
+
+.ex-exercise-edit-sets-title {
+    color: #495057;
+    font-weight: 600;
+    font-size: 1rem;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.ex-exercise-edit-sets-title i {
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.ex-exercise-edit-sets-count {
+    background: #e9ecef;
+    color: #495057;
+    padding: 0.25rem 0.75rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 500;
+}
+
+.ex-exercise-edit-sets-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.ex-exercise-set-wrapper {
+    position: relative;
+}
+
+/* 세트 추가 버튼 */
+.ex-exercise-add-set-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.ex-exercise-add-set-btn {
+    background: #f8f9fa;
+    border: 1px solid #dee2e6;
+    color: #6c757d;
+    padding: 0.75rem 1.5rem;
+    border-radius: 8px;
+    font-weight: 500;
+    font-size: 0.9rem;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.ex-exercise-add-set-btn:hover {
+    background: #e9ecef;
+    border-color: #adb5bd;
+    color: #495057;
+}
+
+
+
+/* 애니메이션 효과 */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ex-exercise-input-card {
+    animation: fadeInUp 0.3s ease-out forwards;
+}
+
+/* 포커스 상태 개선 */
+button:focus {
+    outline: none;
+}
+
+.ex-add-exercise-nav-btn:focus,
+.ex-add-exercise-close-btn:focus,
+.ex-add-exercise-routine-btn:focus,
+.ex-add-exercise-add-btn:focus,
+.ex-add-exercise-submit-btn:focus,
+.ex-exercise-input-delete-btn:focus,
+.ex-exercise-add-set-btn:focus {
+    box-shadow: 0 0 0 3px rgba(108, 117, 125, 0.2);
+}

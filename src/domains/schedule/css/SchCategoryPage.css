@@ -1,0 +1,133 @@
+.sch-category-page {
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.sch-category-page__title {
+  margin-bottom: 20px;
+  color: #333;
+  font-size: 24px;
+}
+
+.sch-category-page__add-section {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+  align-items: center;
+}
+
+.sch-category-page__input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+.sch-category-page__input:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+.sch-category-page__add-btn {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.sch-category-page__add-btn:hover:not(:disabled) {
+  background-color: #0056b3;
+}
+
+.sch-category-page__add-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.sch-category-page__list-section {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.sch-category-page__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sch-category-page__list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.sch-category-page__list-item:last-child {
+  border-bottom: none;
+}
+
+.sch-category-page__category-name {
+  font-size: 16px;
+  color: #333;
+}
+
+.sch-category-page__delete-btn {
+  padding: 6px 12px;
+  background-color: #f8f9fa;
+  color: #6c757d;
+  border: 1px solid #dc3545;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.sch-category-page__delete-btn:hover {
+  background-color: #f8f9fa;
+  color: #495057;
+  border-color: #dc3545;
+}
+
+.sch-category-page__empty-message {
+  text-align: center;
+  color: #6c757d;
+  font-style: italic;
+  margin: 0;
+}
+
+.fab-buttons-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+}
+
+.fab-button {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 56px;
+  height: 56px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+.fab-button:hover {
+  background-color: #218838;
+}
+
+.fab-button:active {
+  background-color: #1e7e34;
+}

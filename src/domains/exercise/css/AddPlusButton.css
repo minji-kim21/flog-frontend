@@ -1,0 +1,59 @@
+/* .add-plus-button {
+    position: fixed;
+    bottom: 5rem;
+    right: max(calc(50% - 212.5px + 1rem), 1rem);
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #ffffff;
+    color: black;
+    text-align: center;
+    line-height: 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 6px #B1B1B1FF;
+    z-index: 1000;
+    border: none;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-plus-button:hover {
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+} */
+
+.add-plus-button {
+    position: fixed;
+    bottom: 5rem;
+    right: max(calc(50% - 212.5px + 1rem), 1rem);
+    width: 2.5rem;
+    height: 2.5rem;
+    background-color: #80D028;
+    color: #fcfcfc;
+    /*color: #00A651;*/
+    /*background-color: #99D952;*/
+    /*color: white;*/
+    text-align: center;
+    line-height: 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    text-decoration: none;
+    box-shadow: 0 2px 6px #B1B1B1FF;
+    z-index: 1000;
+    border: none;
+    transition: background-color 0.2s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.add-plus-button:hover {
+    /*background-color: #f0f0f0;*/
+    /*color: #007c3e;*/
+    transform: translateY(-1px);
+    transition: all 0.2s ease;
+}
+

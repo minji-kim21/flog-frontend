@@ -1,0 +1,80 @@
+/* ChallengeDeleteModal.css */
+.c-delete-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.45); /* 기존과 동일 톤 */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.c-delete-modal {
+  width: min(90vw, 400px);                 /* .c-modal과 동일 폭 */
+  background: #fff;
+  border-radius: 8px;                      /* 더 둥글게 */
+  box-shadow: 0 20px 60px rgba(0,0,0,0.25); /* 더 부드러운 그림자 */
+  overflow: hidden;
+  /* border 제거: 느낌을 소프트하게 */
+}
+
+.c-delete-header {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  padding: 1rem 1.2rem;                     /* 여유 패딩 */
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.c-delete-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #ef4444;
+}
+
+.c-delete-title {
+  margin: 0;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.c-delete-body {
+  padding: 0.9rem 1.2rem 0.8rem;
+  color: #555;
+  font-size: .95rem;
+}
+
+.c-delete-footer {
+  /* border-top: 1px solid #f0f0f0;    */
+  padding: 0.9rem 1.2rem 1.0rem;            /* .c-modal 느낌의 여백 */
+  display: grid;
+  grid-template-columns: 1fr 1fr;           /* 좌우 반반 */
+  gap: .5rem;
+}
+
+.c-delete-footer .btn {
+  border-radius: 4px;
+  padding: 0.6rem 0.4rem;
+  font-weight: 500;
+  font-size: .9rem;
+  transition: all .2s ease;
+}
+
+/* 취소 */
+.c-delete-footer .btn-light {
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  color: #111;
+}
+
+/* 삭제(위험) */
+.c-delete-footer .btn-danger {
+  background: #ef4444;
+  border: 1px solid #ef4444;
+  color: #fff;
+}
+
+.c-delete-footer .btn-light:hover { background: #f9fafb; }
+.c-delete-footer .btn-danger:hover { background: #dc2626; border-color: #dc2626; }

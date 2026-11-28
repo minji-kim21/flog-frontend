@@ -1,0 +1,210 @@
+.sch-diary-create-page__content {
+  min-height: calc(100vh - 120px);
+  padding: 0;
+  background: white;
+}
+
+.sch-diary-create-page__title {
+  font-size: 28px;
+  font-weight: 700;
+  color: black;
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.sch-diary-create-page__form-container {
+  max-width: 600px;
+  margin: 0 auto;
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sch-diary-create-page__form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.sch-diary-create-page__form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sch-diary-create-page__label {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2e7d32;
+  margin-bottom: 5px;
+}
+
+.sch-diary-create-page__input {
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.sch-diary-create-page__input:focus {
+  outline: none;
+  border-color: #7ed321;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(126, 211, 33, 0.1);
+}
+
+.sch-diary-create-page__textarea {
+  padding: 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 12px;
+  font-size: 16px;
+  line-height: 1.6;
+  resize: vertical;
+  min-height: 200px;
+  font-family: inherit;
+  transition: all 0.3s ease;
+  background: #fafafa;
+}
+
+.sch-diary-create-page__textarea:focus {
+  outline: none;
+  border-color: #7ed321;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(126, 211, 33, 0.1);
+}
+
+.sch-diary-create-page__mood-weather {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.sch-diary-create-page__emoji-selector {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sch-diary-create-page__emoji-option {
+  width: 45px;
+  height: 45px;
+  border: 2px solid #e0e0e0;
+  border-radius: 50%;
+  background: #fafafa;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.sch-diary-create-page__emoji-option:hover {
+  border-color: #7ed321;
+  background: #f1f8e9;
+  transform: scale(1.05);
+}
+
+.sch-diary-create-page__emoji-option.active {
+  border-color: #7ed321;
+  background: linear-gradient(135deg, #7ed321, #8bc34a);
+  color: white;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(126, 211, 33, 0.3);
+}
+
+.sch-diary-create-page__buttons {
+  display: flex;
+  gap: 16px;
+  justify-content: flex-end;
+  margin-top: 32px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.sch-diary-create-page__button {
+  padding: 12px 24px;
+  border-radius: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border: 2px solid transparent;
+  min-width: 120px;
+}
+
+.sch-diary-create-page__button--cancel {
+  background: #f8f9fa;
+  color: #6c757d;
+  border-color: #e9ecef;
+}
+
+.sch-diary-create-page__button--cancel:hover:not(:disabled) {
+  background: #e9ecef;
+  color: #495057;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.sch-diary-create-page__button--save {
+  background: linear-gradient(135deg, #7ed321 0%, #8bc34a 100%);
+  color: white;
+  border-color: #7ed321;
+  box-shadow: 0 4px 16px rgba(126, 211, 33, 0.3);
+}
+
+.sch-diary-create-page__button--save:hover:not(:disabled) {
+  background: linear-gradient(135deg, #8bc34a 0%, #7ed321 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(126, 211, 33, 0.4);
+}
+
+.sch-diary-create-page__button:disabled {
+  background: #e9ecef;
+  color: #6c757d;
+  border-color: #e9ecef;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .sch-diary-create-page__content {
+    padding: 16px 12px;
+  }
+
+  .sch-diary-create-page__form-container {
+    padding: 20px;
+    margin: 0 4px;
+  }
+
+  .sch-diary-create-page__title {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .sch-diary-create-page__mood-weather {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .sch-diary-create-page__emoji-option {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .sch-diary-create-page__buttons {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .sch-diary-create-page__textarea {
+    min-height: 150px;
+  }
+}

@@ -1,0 +1,296 @@
+/* 페이지 헤더 스타일 */
+.ex-add-routine-header {
+    padding: 2rem 0 1rem 0;
+    text-align: center;
+}
+
+.ex-add-routine-page-title {
+    color: #2c3e50;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    font-size: 1.5rem;
+}
+
+.ex-add-routine-page-subtitle {
+    color: #6c757d;
+    font-size: 0.95rem;
+    margin-bottom: 0;
+    font-weight: 400;
+}
+
+/* 입력 그룹 스타일 */
+.ex-add-routine-input-group {
+    margin-bottom: 1.5rem;
+}
+
+.ex-add-routine-label {
+    display: block;
+    margin-bottom: 0.75rem;
+    font-weight: 600;
+    color: #495057;
+    font-size: 1rem;
+}
+
+.ex-add-routine-label i {
+    color: #6c757d;
+    width: 16px;
+}
+
+/* 루틴 이름 입력 스타일 - 새 녹색으로 변경 */
+.add-routine-input-title {
+    border: 0;
+    border-bottom: 2px solid #e9ecef;
+    border-radius: 0;
+    padding: 0.75rem 0.5rem;
+    box-shadow: none !important;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.add-routine-input-title:focus,
+.add-routine-input-title:hover {
+    border-bottom: 2px solid #80D028;
+    background: rgba(128, 208, 40, 0.02);
+}
+
+.add-routine-input-title::placeholder {
+    color: #adb5bd;
+    font-weight: 400;
+}
+
+/* 일반 입력 스타일 - 새 녹색으로 변경 */
+.add-routine-input {
+    border: 0;
+    border-bottom: 1px solid #ced4da;
+    border-radius: 0;
+    padding: 0.4rem;
+    box-shadow: none !important;
+    transition: all 0.3s ease;
+}
+
+.add-routine-input:focus,
+.add-routine-input:hover,
+.add-routine-input:active {
+    border-bottom: 1px solid #80D028;
+}
+
+/* 운동 리스트 컨테이너 */
+.ex-add-routine-exercises-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* 운동 항목 카드 개선 - 새 녹색으로 변경 */
+.ex-add-routine-card {
+    background: #fff;
+    border: 1px solid #e8ecef;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.ex-add-routine-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(128, 208, 40, 0.08);
+    border-color: #80D028;
+}
+
+.ex-add-routine-card-body {
+    padding: 1.5rem;
+}
+
+/* 운동 헤더 */
+.ex-add-routine-exercise-header {
+    display: flex;
+    align-items: center;
+}
+
+.ex-add-routine-card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #2c3e50;
+    margin-bottom: 0;
+    display: flex;
+    align-items: center;
+}
+
+.ex-add-routine-card-title i {
+    color: #80D028;
+    font-size: 0.9rem;
+}
+
+/* 삭제 버튼 개선 */
+.ex-add-routine-delete-container {
+    display: flex;
+    align-items: center;
+}
+
+.ex-add-routine-delete-btn {
+    color: #dc3545;
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 0.5rem;
+    border-radius: 6px;
+    transition: all 0.2s ease;
+    background: rgba(220, 53, 69, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+}
+
+.ex-add-routine-delete-btn:hover {
+    background: rgba(220, 53, 69, 0.2);
+    color: #c82333;
+    transform: scale(1.1);
+}
+
+/* 입력 필드들 컨테이너 */
+.ex-add-routine-inputs {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+/* 운동 추가 버튼 - 새 녹색으로 변경 */
+.ex-add-routine-add-exercise {
+    display: flex;
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.ex-add-routine-add-btn {
+    background: linear-gradient(135deg, #80D028 0%, #99D952 100%);
+    color: white;
+    border: none;
+    padding: 0.875rem 2rem;
+    border-radius: 25px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(128, 208, 40, 0.2);
+}
+
+.ex-add-routine-add-btn:hover {
+    background: linear-gradient(135deg, #6bb022 0%, #85c246 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 16px rgba(128, 208, 40, 0.3);
+}
+
+.ex-add-routine-add-btn:active {
+    transform: translateY(0);
+}
+
+.ex-add-routine-add-btn i {
+    font-size: 0.85rem;
+}
+
+/* 하단 버튼 개선 */
+.ex-add-routine-bottom-btn {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    width: 100%;
+    background-color: white;
+    z-index: 990;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 -4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.ex-add-routine-bottom-btn-cancel {
+    border: 0;
+    border-top: #e9ecef 2px solid;
+    border-radius: 0;
+    color: #6c757d;
+    font-weight: 600;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-add-routine-bottom-btn-cancel:hover {
+    background: #f8f9fa;
+    color: #495057;
+    border-top-color: #dc3545;
+}
+
+/* 등록 버튼 - 새 녹색으로 변경 */
+.ex-add-routine-bottom-btn-plus {
+    border: 0;
+    border-top: #80D028 2px solid;
+    border-radius: 0;
+    background: #80D028;
+    color: white;
+    font-weight: 600;
+    padding: 1rem 0;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ex-add-routine-bottom-btn-plus:hover {
+    background: #6bb022;
+    border-top-color: #6bb022;
+}
+
+/* 반응형 개선 */
+@media (max-width: 576px) {
+    .container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .ex-add-routine-header {
+        padding: 1.5rem 0 1rem 0;
+    }
+
+    .ex-add-routine-page-title {
+        font-size: 1.3rem;
+    }
+
+    .ex-add-routine-card-body {
+        padding: 1.25rem;
+    }
+
+    .ex-add-routine-add-btn {
+        padding: 0.75rem 1.5rem;
+        font-size: 0.9rem;
+    }
+}
+
+/* 애니메이션 효과 */
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.ex-add-routine-card {
+    animation: slideIn 0.3s ease-out forwards;
+}
+
+/* 포커스 상태 개선 - 새 녹색으로 변경 */
+.ex-add-routine-add-btn:focus,
+.ex-add-routine-bottom-btn-cancel:focus,
+.ex-add-routine-bottom-btn-plus:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(128, 208, 40, 0.2);
+}

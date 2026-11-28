@@ -1,0 +1,175 @@
+import TopNavigation from "../../../commons/components/TopNavigation.jsx";
+import BottomNavigation from "../../../commons/components/BottomNavigation.jsx";
+import 'react-calendar/dist/Calendar.css';
+
+import {useEffect, useState} from "react";
+import Calendar from "react-calendar";
+import ExerciseTabNavi from "../components/ExerciseTabNavi.jsx";
+import useExerciseService from "../service/exerciseService.js";
+import useAuthGuard from "../service/authGuard.js";
+import ExerciseLogList from "../components/ExerciseLogList.jsx";
+import AddPlusButton from "../components/AddPlusButton.jsx";
+import ExOffcanvas from "../components/ExOffcanvas.jsx";
+import { v4 as uuidv4 } from 'uuid';
+
+import 'react-datepicker/dist/react-datepicker.css';
+import '../css/ExerciseRecord.css';
+import { useNavigate } from "react-router-dom";
+import { set } from "date-fns";
+
+
+export default function ExerciseRecord() {
+
+    const exerciseService = useExerciseService();
+    const [date, setDate] = useState(new Date());
+    const [exerciseLog, setExerciseLog] = useState([]);
+    const [recordsByDate, setRecordsByDate] = useState({});
+    // const [showOffcanvas, setShowOffcanvas] = useState(false);
+    const navigate = useNavigate();
+
+    const [activeTab, setActiveTab] = useState('record'); // 'record' or 'routine
+
+    const goRoutinePage = () => {
+        navigate("/exercise/routine");
+    }
+
+    useAuthGuard();
+
+    // 운동 기록 내용 조회
+    // useEffect(() => {
+    //     const fetchExerciseLog = async () => {
+    //         try {
+    //             const logDate = formatDate(date);
+    //             const res = await exerciseService.getExerciseLog(logDate);
+    //             if (res.result) {
+    //                 setExerciseLog(res.result);
+                    
+    //             } else {
+    //                 setExerciseLog([]);
+    //             }
+    //         } catch (err) {
+    //             console.error("log 운동 기록 조회 실패:", err);
+    //         }
+    //     };
+
+    //     fetchExerciseLog();
+    // }, [date]);
+
+    useEffect(() => {
+        const fetchExerciseLog = async () => {
+            try {
+                const logDate = formatDate(date);
+                const res = await exerciseService.getExerciseLog(logDate);
+                if (res && res.length > 0) {
+                    setExerciseLog(res);
+                    console.log("운동 기록 조회 성공3:", res)
+                } else {
+                    setExerciseLog([]);
+                    console.log("운동기록이 없거나 빈 배열")
+                }
+            } catch (err) {
+                console.error("log 운동 기록 조회 실패:", err);
+            }
+        };
+
+        fetchExerciseLog();
+    }, [date]);
+
+    // 달력에 운동 유무 표시
+    useEffect(() => {
+        const getAllRecordedDates = async() => {
+            try {
+                const response = await exerciseService.getAllRecordedDates();
+
+                // 날짜 리스트를 recordsByDate 객체로 변환
+                const recordMap = {};
+                response.forEach(dateStr => {
+                    recordMap[dateStr] = true;
+                });
+                setRecordsByDate(recordMap);
+            } catch(error){
+                console.error("date운동 기록 조회 실패:", error);
+            }
+        }
+        getAllRecordedDates();
+    }, []);
+
+    // 날짜 포맷팅
+    const formatDate = (dateObj) => {
+        if (!dateObj) return '';
+        return dateObj.toLocaleDateString('ko-KR', {
+            year: 'numeric',
+            month: '2-digit',
+            day: '2-digit'
+        }).replace(/\. /g, '-').replace(/\.$/, '');
+    };
+
+    // AddExercise.jsx로 이동
+    const handleAddButtonClick = () => {
+        navigate("/exercise/add-ex");
+    };
+
+
+    return(
+        <>
+            <div className="container">
+                <TopNavigation/>
+
+                {/* 상단 리모콘 */}
+                <ExerciseTabNavi/>
+
+                {/* <div className="row">
+                    <div className="col my-3 text-center ex-exercise-record-add-routine" onClick={goRoutinePage}>
+                        <span>나의 루틴 관리 <i className="fa-solid fa-forward"></i></span>
+                    </div>
+                </div> */}
+
+                <div className="row">
+                    <div className="col ex-record-top-change-btn">
+                        <button className={`${activeTab === 'record' ? 'ex-record-top-change-inner-btn-active' : 'ex-record-top-change-inner-btn'} me-1`}
+                        onClick={() => setActiveTab('record')}>운동 기록</button>
+                        <button className={`${activeTab === 'routine' ? 'ex-record-top-change-inner-btn-active' : 'ex-record-top-change-inner-btn'}`}
+                        onClick={() => setActiveTab('routine')}>운동 루틴</button>
+                    </div>
+                </div>
+
+                <div className="row">
+                    <div className="col">
+                        <Calendar onChange={setDate} value={date} locale="ko-KR" className="custom-calendar"
+                        calendarType="gregory" prev2Label={null} next2Label={null}
+                        tileContent={({date: d, view}) => {
+                            const dateStr = formatDate(d);
+                            const isRecord = recordsByDate[dateStr];
+                            if(view === 'month'){
+                                return (<div className="tile-wrapper">
+                                    <span className="tile-day">{d.getDate()}</span>
+                                    <span className="tile-dot">{isRecord ? '●' : ''}</span>
+                                </div>);
+                            }
+                            return  null;
+                        }}
+                        formatDay={() => ""}
+                        />
+                        {/* <div className="d-flex justify-content-end mb-2">
+                            <button className="btn-today" onClick={() => setDate(new Date())}>오늘</button>
+                        </div> */}
+                    </div>
+                </div>
+
+                <div className="row">
+                    <div className="col mt-4">
+                        {/* <p>{formatDate(date)}</p> */}
+                        <ExerciseLogList exerciseLog={exerciseLog} />
+                    </div>
+                </div>
+
+                {/* 추가 버튼 */}
+                <AddPlusButton onClick={handleAddButtonClick} />
+
+                <BottomNavigation/>
+            </div>
+
+
+        </>
+    )
+}

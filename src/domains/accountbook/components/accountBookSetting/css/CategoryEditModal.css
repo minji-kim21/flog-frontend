@@ -1,0 +1,43 @@
+.category-modal-content {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    z-index: 9999;
+}
+
+.icon-picker {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.icon-picker p {
+    margin: 0;
+    font-weight: 500;
+    color: #555;
+}
+
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(40px, 1fr));
+    gap: 10px;
+}
+
+.icon-btn {
+    font-size: 1.8rem;
+    border: 2px solid transparent;
+    background-color: transparent;
+    border-radius: 8px;
+    cursor: pointer;
+    padding: 4px;
+    transition: all 0.2s ease-in-out;
+}
+
+.icon-btn:hover {
+    transform: scale(1.1);
+}
+
+.icon-btn.selected {
+    border-color: #5EB641;
+    background-color: #e6f7e2;
+}

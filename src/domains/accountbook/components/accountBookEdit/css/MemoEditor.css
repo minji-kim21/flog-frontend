@@ -1,0 +1,16 @@
+/* 메모 input의 스타일을 커스텀합니다. */
+.custom-memo-input {
+  background-color: transparent;
+  border: none;
+  font-size: 1rem;
+  color: rgb(105, 105, 105);
+  line-height: 1.5;
+  padding: 0;
+  width: 100%;
+  text-align: left;
+}
+
+/* 포커스 됐을 때 나타나는 파란색 테두리(box-shadow)를 제거합니다. */
+.custom-memo-input:focus {
+  outline: none;
+}

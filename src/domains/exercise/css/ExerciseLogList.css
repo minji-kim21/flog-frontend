@@ -1,0 +1,116 @@
+/* ExerciseLogList 드래그 스타일 */
+.exercise-log-container {
+    position: relative;
+}
+
+.exercise-log-item {
+    position: relative;
+    margin-bottom: 1rem;
+    background: white;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.exercise-log-item.dragging {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* 액션 버튼 배경 */
+.action-buttons {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    z-index: 1;
+}
+
+.edit-action {
+    flex: 1;
+    background: #28a745;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+.delete-action {
+    flex: 1;
+    background: #dc3545;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 14px;
+}
+
+.edit-action i,
+.delete-action i {
+    font-size: 18px;
+    margin-bottom: 4px;
+}
+
+/* 메인 컨텐츠 */
+.log-content {
+    position: relative;
+    z-index: 2;
+    background: white;
+    padding: 1rem;
+    cursor: grab;
+    user-select: none;
+    touch-action: pan-y; /* 세로 스크롤은 허용, 가로는 제한 */
+}
+
+.log-content:active {
+    cursor: grabbing;
+}
+
+/* 드래그 상태일 때 텍스트 선택 방지 */
+.exercise-log-item.dragging .log-content {
+    user-select: none;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+}
+
+/* 모바일 최적화 */
+@media (max-width: 768px) {
+    .exercise-log-item {
+        margin-left: -15px;
+        margin-right: -15px;
+        border-radius: 0;
+    }
+    
+    .log-content {
+        padding: 0.75rem 1rem;
+    }
+    
+    .edit-action,
+    .delete-action {
+        font-size: 12px;
+    }
+    
+    .edit-action i,
+    .delete-action i {
+        font-size: 16px;
+    }
+}
+
+/* 드래그 힌트 애니메이션 */
+@keyframes dragHint {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(5px); }
+}
+
+.exercise-log-item:hover .log-content {
+    animation: dragHint 2s ease-in-out infinite;
+}
+
+.exercise-log-item.dragging:hover .log-content {
+    animation: none;
+}

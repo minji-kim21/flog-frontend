@@ -1,0 +1,101 @@
+/* 모달 백드롭 */
+.ex-alert-modal-backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 10000;
+    animation: ex-alert-modal-fadeIn 0.2s ease-out;
+}
+
+/* 모달 콘텐츠 */
+.ex-alert-modal-content {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+    width: 320px;
+    max-width: 90vw;
+    animation: ex-alert-modal-slideIn 0.3s ease-out;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* 모달 헤더 */
+.ex-alert-modal-header {
+    padding: 24px 24px 16px 24px;
+}
+
+.ex-alert-modal-icon {
+    margin-bottom: 12px;
+    color: #f59e0b; /* amber-500 */
+}
+
+.ex-alert-modal-title {
+    margin: 0;
+    font-size: 18px;
+    font-weight: 600;
+    color: #1f2937;
+}
+
+/* 모달 본문 */
+.ex-alert-modal-body {
+    padding: 0 24px 20px 24px;
+}
+
+.ex-alert-modal-body p {
+    margin: 0;
+    font-size: 14px;
+    color: #6b7280;
+    line-height: 1.5;
+}
+
+/* 모달 푸터 */
+.ex-alert-modal-footer {
+    padding: 0 24px 24px 24px;
+}
+
+/* 버튼 공통 스타일 */
+.ex-alert-modal-btn {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    width: 100%;
+}
+
+/* 확인 버튼 */
+.ex-alert-modal-btn-primary {
+    background-color: #f59e0b; /* amber-500 */
+    color: white;
+}
+
+.ex-alert-modal-btn-primary:hover {
+    background-color: #d97706; /* amber-600 */
+}
+
+/* 애니메이션 */
+@keyframes ex-alert-modal-fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes ex-alert-modal-slideIn {
+    from { opacity: 0; transform: translateY(-10px) scale(0.95); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+/* 반응형 대응 */
+@media (max-width: 480px) {
+    .ex-alert-modal-content {
+        width: 280px;
+        margin: 20px;
+    }
+}

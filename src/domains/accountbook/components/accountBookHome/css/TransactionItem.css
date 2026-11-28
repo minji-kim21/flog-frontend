@@ -1,0 +1,58 @@
+.transaction-item {
+  list-style: none;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.transaction-item:last-child {
+  border-bottom: none;
+}
+
+.transaction-item .text-inherit {
+  color: inherit;
+}
+
+/* 아이콘 컨테이너에서 배경색을 제거하고 투명하게 만듭니다. */
+.transaction-item .icon-container {
+  width: 40px;
+  height: 40px;
+  margin-top: 5px;
+  background-color: transparent;
+}
+
+.transaction-item .category-name {
+  font-weight: 400;
+  font-size: 0.8rem;
+  color: #888;
+}
+
+.transaction-item .memo {
+  font-size: 1rem;
+  font-weight: 500;
+  color: #333;
+  margin-bottom: 2px;
+}
+
+.transaction-item .amount {
+  display: inline-block;
+  min-width: 100px;      /* 리스트 폭에 맞춰 조절 */
+  text-align: right;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.transaction-item .amount.income {
+  margin-right: 10px;;
+  color:rgba(3, 106, 196, 1);
+}
+
+.transaction-item .amount.expense {
+  margin-right: 10px;;
+  color: #d32f2f;
+}
+
+.amount-col {
+  flex: 0 0 auto;        /* 내용만큼만 차지 */
+  width: max-content;    /* 컨텐츠 너비에 맞춤 */
+  margin-left: auto;     /* 오른쪽 끝으로 밀기 (ms-auto 대체/보완) */
+  text-align: right;
+}

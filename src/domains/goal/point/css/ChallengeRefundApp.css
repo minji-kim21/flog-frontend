@@ -1,0 +1,526 @@
+/* ChallengeRefundApp.css */
+
+.goal-refund-container {
+    max-width: 425px;
+    min-height: 100vh;
+    margin: 0 auto;
+    background-color: #ffffff;
+    background-color: #f9fafb;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    /* padding-bottom: 4rem; */
+}
+
+.goal-refund-page {
+    
+}
+
+/* Header */
+.goal-refund-header {
+    background-color: #ffffff;
+    padding: 24px 16px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.goal-refund-header-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0;
+}
+
+.goal-refund-back-button {
+    cursor: pointer;
+    padding: 4px;
+}
+
+.goal-refund-header-spacer {
+    width: 24px;
+}
+
+/* Summary Card */
+.goal-refund-summary-card {
+    /* background: linear-gradient(135deg, #2563eb, #7c3aed); */
+    background: rgb(108, 92, 231);
+    margin: 16px;
+    border-radius: 16px;
+    padding: 24px;
+    color: white;
+}
+
+.goal-refund-summary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.goal-refund-summary-amount {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 0;
+}
+
+.goal-refund-summary-label {
+    color: rgba(219, 234, 254, 0.8);
+    font-size: 14px;
+    margin: 0;
+}
+
+.goal-refund-summary-stats {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+}
+
+.goal-refund-summary-stat-label {
+    color: rgba(219, 234, 254, 0.7);
+    margin: 0;
+}
+
+.goal-refund-summary-stat-value {
+    font-weight: 600;
+    margin: 2px 0 0 0;
+}
+
+/* Challenge List */
+.goal-refund-challenge-list {
+    padding: 0 16px;
+}
+
+.goal-refund-section-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+/* Challenge Card */
+.goal-refund-challenge-card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 16px;
+    margin-bottom: 12px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+    border: 1px solid #f3f4f6;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.goal-refund-challenge-card:hover {
+    transform: translateY(-1px);
+}
+
+.goal-refund-challenge-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.goal-refund-challenge-info {
+    flex: 1;
+}
+
+.goal-refund-challenge-title {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0 0 4px 0;
+}
+
+.goal-refund-challenge-participants {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0;
+}
+
+/* Status Badge */
+.goal-refund-status-badge {
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.goal-refund-status-completed {
+    color: #065f46;
+    background-color: #d1fae5;
+}
+
+.goal-refund-status-progress {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+}
+
+/* Challenge Footer */
+.goal-refund-challenge-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.goal-refund-challenge-details {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.goal-refund-challenge-detail-item {
+    margin: 0 0 4px 0;
+}
+
+.goal-refund-refund-amount {
+    text-align: right;
+}
+
+.goal-refund-amount-completed {
+    color: #059669;
+    font-weight: 600;
+    margin: 0;
+}
+
+.goal-refund-amount-progress {
+    color: #2563eb;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Detail Card */
+.goal-refund-detail-card {
+    background-color: #ffffff;
+    margin: 16px;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.goal-refund-detail-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 16px;
+}
+
+.goal-refund-detail-title {
+    font-size: 20px;
+    font-weight: bold;
+    color: #111827;
+    margin: 0 0 16px 0;
+}
+
+.goal-refund-detail-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.goal-refund-detail-grid-item {
+    text-align: center;
+    padding: 16px;
+    background-color: #f9fafb;
+    border-radius: 8px;
+}
+
+.goal-refund-grid-icon {
+    margin: 0 auto 8px auto;
+}
+
+.goal-refund-grid-label {
+    font-size: 14px;
+    color: #6b7280;
+    margin: 0 0 4px 0;
+}
+
+.goal-refund-grid-value {
+    font-weight: 600;
+    margin: 0;
+}
+
+/* Progress Bar */
+.goal-refund-progress-container {
+    margin-bottom: 24px;
+     
+}
+
+.goal-refund-progress-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+.goal-refund-progress-label {
+    color: #6b7280;
+}
+
+.goal-refund-progress-percent {
+    font-weight: 500;
+}
+
+.goal-refund-progress-bar {
+    width: 100%;
+    height: 12px;
+    background-color: #e5e7eb;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.goal-refund-progress-fill {
+    height: 100%;
+    border-radius: 6px;
+    transition: width 0.3s ease;
+}
+
+.goal-refund-progress-green {
+    background-color: #10b981;
+}
+
+.goal-refund-progress-yellow {
+    background-color: #f59e0b;
+}
+
+.goal-refund-progress-red {
+    background-color: #ef4444;
+}
+
+/* Refund Info */
+.goal-refund-info-card {
+    background-color: #ffffff;
+    margin: 16px;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.goal-refund-info-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 16px;
+}
+
+.goal-refund-info-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.goal-refund-info-label {
+    color: #6b7280;
+}
+
+.goal-refund-info-value {
+    font-weight: 600;
+}
+
+.goal-refund-info-value-green {
+    font-weight: 600;
+    color: #059669;
+}
+
+.goal-refund-info-value-blue {
+    font-weight: 600;
+    color: #2563eb;
+}
+
+.goal-refund-info-border {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 16px;
+}
+
+.goal-refund-final-label {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.goal-refund-final-amount-green {
+    font-size: 20px;
+    font-weight: bold;
+    color: #059669;
+}
+
+.goal-refund-final-amount-blue {
+    font-size: 20px;
+    font-weight: bold;
+    color: #2563eb;
+}
+
+/* Action Button */
+.goal-refund-action-button {
+    width: calc(100% - 32px);
+    background-color: #059669;
+    color: white;
+    padding: 16px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    margin: 4px 16px 32px 16px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.goal-refund-action-button:hover {
+    background-color: #047857;
+}
+
+/* Info Box */
+.goal-refund-info-box {
+    background-color: #dbeafe;
+    border: 1px solid #93c5fd;
+    border-radius: 12px;
+    padding: 16px;
+    margin: 24px 16px 32px 16px;
+    display: flex;
+    align-items: center;
+}
+
+.goal-refund-info-box-icon {
+    margin-right: 12px;
+}
+
+.goal-refund-info-box-text {
+    color: #1e40af;
+    font-weight: 500;
+    margin: 0 0 4px 0;
+}
+
+.goal-refund-info-box-subtext {
+    color: #2563eb;
+    font-size: 14px;
+    margin: 0;
+}
+
+/* Modal */
+.goal-refund-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2000;
+    padding: 16px;
+}
+
+.goal-refund-modal {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    max-width: 360px;
+    width: 100%;
+    max-height: 80vh;
+    overflow-y: auto;
+    box-shadow: 0 20px 25px rgba(0, 0, 0, 0.15);
+}
+
+.goal-refund-modal-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.goal-refund-modal-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: #111827;
+    margin: 0;
+}
+
+.goal-refund-modal-close {
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    padding: 4px;
+    color: #6b7280;
+    font-size: 18px;
+}
+
+.goal-refund-modal-content {
+    text-align: center;
+}
+
+.goal-refund-modal-success-icon {
+    width: 64px;
+    height: 64px;
+    background-color: #d1fae5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 16px auto;
+}
+
+.goal-refund-modal-success-title {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.goal-refund-modal-success-message {
+    color: #6b7280;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.goal-refund-modal-details {
+    background-color: #f9fafb;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 20px;
+}
+
+.goal-refund-modal-details-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.goal-refund-modal-details-row:last-child {
+    margin-bottom: 0;
+}
+
+.goal-refund-modal-details-label {
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.goal-refund-modal-details-amount {
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.goal-refund-modal-details-date {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.goal-refund-modal-button {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.goal-refund-modal-button-primary {
+    background-color: #2563eb;
+    color: white;
+}
+
+.goal-refund-modal-button-primary:hover {
+    background-color: #1d4ed8;
+}

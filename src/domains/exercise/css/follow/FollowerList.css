@@ -1,0 +1,140 @@
+/* ========== 헤더 스타일 ========== */
+
+.ex-add-exercise-header {
+    background: #fff;
+    border-bottom: 1px solid #e9ecef;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.ex-follow-header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 0;
+    position: relative;
+}
+
+.ex-follow-back-btn {
+    position: absolute;
+    left: 0;
+    background: none;
+    border: none;
+    font-size: 1.2em;
+    color: #333;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.ex-follow-back-btn:hover {
+    color: #000;
+}
+
+.ex-follow-nickname {
+    font-weight: bold;
+    font-size: 1.1em;
+    color: #000;
+}
+
+/* ========== 탭 스타일 ========== */
+.ex-follow-tabs {
+    position: relative;
+    border-bottom: 1px solid #e0e0e0;
+    margin-bottom: 20px;
+}
+
+.ex-follow-tab {
+    cursor: pointer;
+    padding: 15px 0;
+    transition: all 0.3s ease;
+}
+
+/*.ex-follow-tab:hover {*/
+/*    background-color: #f8f9fa;*/
+/*}*/
+
+.ex-follow-tab-number {
+    font-size: 1em;
+    margin-bottom: 1px;
+    color: #666;
+    font-weight: normal;
+    transition: all 0.3s ease;
+}
+
+.ex-follow-tab-label {
+    font-size: 0.8em;
+    color: #666;
+    font-weight: normal;
+    transition: all 0.3s ease;
+}
+
+/* 활성 탭 스타일 */
+.ex-follow-tab.active .ex-follow-tab-number,
+.ex-follow-tab.active .ex-follow-tab-label {
+    color: #000;
+    font-weight: bold;
+}
+
+ /*슬라이딩 밑줄*/
+.ex-follow-tab-slider {
+    position: absolute;
+    bottom: 0;
+    /* 시작점 잡는 가로길이... */
+    width: 8.7%;
+    height: 3px;
+    transition: left 0.3s ease;
+    z-index: 10;
+    transform: translateX(-100%); /* 슬라이더 자체의 중심을 기준으로 위치 조정 */
+}
+
+.ex-follow-tab-slider-line {
+    width: 3rem;
+    height: 100%;
+    background-color: #333;
+    border-radius: 2px;
+}
+
+/* ========== 컨텐츠 영역 ========== */
+.ex-follow-content {
+    margin-top: 20px;
+    min-height: 300px;
+}
+
+/* ========== 반응형 디자인 ========== */
+@media (max-width: 768px) {
+    .ex-follow-header {
+        padding: 12px 0;
+    }
+
+    .ex-follow-nickname {
+        font-size: 1em;
+    }
+
+    .ex-follow-tab {
+        padding: 12px 0;
+    }
+
+    .ex-follow-tab-number {
+        font-size: 0.9em;
+    }
+
+    .ex-follow-tab-label {
+        font-size: 0.75em;
+    }
+
+    .ex-follow-tab-slider {
+        width: 35px; /* 모바일에서 약간 작게 */
+    }
+}
+
+.ex-follow-tab-slider-line-under {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 40px;
+    height: 3px;
+    background-color: #333;
+    border-radius: 2px;
+}

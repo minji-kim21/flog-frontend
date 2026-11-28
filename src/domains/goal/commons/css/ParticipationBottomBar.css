@@ -1,0 +1,119 @@
+/* 바텀바 전체 컨테이너 */
+.participation-bottom-bar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    min-width: 375px;
+    max-width: 425px;
+    background: white;
+    border-top: 1px solid #dee2e6;
+    z-index: 100;
+}
+
+/* 상태별 알림 메시지 */
+.challenge-notice {
+    background-color: #343a40;
+    color: white;
+    padding: 6px 16px;
+    font-size: 0.85rem;
+    text-align: center;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.challenge-notice.d-none {
+    display: none;
+}
+
+/* 메인 바텀바 내용 */
+.bottom-bar-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+}
+
+/* 날짜 섹션 */
+.date-section {
+    flex: 1;
+    cursor: pointer;
+    font-size: 0.85rem;
+    color: #212121e8;
+}
+
+.period-range {
+    border-bottom: 0.104rem solid #535353;
+    color: #333;
+    padding-bottom: 1px;
+    display: inline-block;
+    margin-bottom: 4px;
+}
+
+.period-range::after {
+    content: " 📅";
+    margin-left: 4px;
+}
+
+.period-label {
+    font-size: 0.8rem;
+    color: #666;
+}
+
+/* 버튼 섹션 */
+.button-section {
+    flex-shrink: 0;
+}
+
+/* 참가하기 버튼 - 요청하신 스타일 */
+.join-button {
+    width: auto;
+    min-width: 160px;
+    max-width: 180px;
+    background-color: #495057;
+    color: white;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.75rem 1rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.2s ease-in-out;
+}
+
+.join-button:hover:not(:disabled) {
+    background: #343a40;
+}
+
+.join-button:disabled {
+    background-color: #bdbdbd;
+    cursor: not-allowed;
+}
+
+/* 이미 참여한 상태 */
+.already-joined {
+    padding: 0.75rem 1rem;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    min-width: 100px;
+}
+
+/* 참여 불가 상태 */
+.join-disabled {
+    padding: 0.75rem 1rem;
+    background-color: #f8f9fa;
+    color: #6c757d;
+    border: 1px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: bold;
+    text-align: center;
+    cursor: not-allowed;
+    min-width: 100px;
+}
+
